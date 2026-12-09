@@ -1,0 +1,29 @@
+Случайно выбранные галактики, системы и подземелья
+
+****
+GALAXY1: [Galaxy_Gxy1:ANY]
+GALAXY2: [Galaxy_Gxy2]
+
+SYS1: [System_A]
+SYS2: [System_B:?:any]
+
+SHIP1: [Derelict_Apple]
+SHIP2: [Derelict_Orange]
+
+OUTPOST1: [Outpost_M]
+OUTPOST2: [Outpost_Z]
+
+****
+Переменные, ссылающиеся на ранее использованные переменные
+
+Ищите '[Derelict_1:Galaxy_Gx3]' в GALAXY2 ([Galaxy_Gxy2])
+Ищите '[Derelict_2:System_A]' в SYS1 ([System_A])
+Система, где находится SHIP1 ([Derelict_Apple]): [System_BigApple:Derelict_Apple]
+Галактика, где находится SHIP1 ([Derelict_Apple]): [Galaxy_BigApple:Derelict_Apple]
+
+****
+Ссылки на специальные свойства (поддержка ограничена)
+
+SHIP2 ([Derelict:this]) имеет возраст [Derelict.age] дней
+Использование скрытой переменной [Derelict_Invisible.hidden] позволяет ссылаться на неё
+ без отображения в логе. Система скрытого корабля: [System_OfHidden:Derelict_Invisible]

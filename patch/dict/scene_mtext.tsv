@@ -1,0 +1,234 @@
+Input Selection:	Ввод выбора:
+Manual for Standard Salvage Vessel Operation (v2.103)	Руководство по эксплуатации спасательного судна (v2.103)
+Press the ' key (single-quote) to toggle icons	Клавиша ' вкл/выкл значки
+Press ctrl + arrows to navigate console	Ctrl + стрелки — навигация по консоли
+Additional stats revealed as play progresses	Дополнительная статистика откроется по ходу игры
+Warning: Modification of core system files is not recommended	Внимание: изменение системных файлов не рекомендуется
+Warning: You have more X than [ship name] supports.  Some will need to be scrapped / jettisoned to comandeer.	Внимание: у вас X больше, чем поддерживает [имя корабля]. Часть придётся списать/выбросить для захвата.
+Attempting to reacquire...	Попытка повторного захвата...
+Video signal lost	Видеосигнал потерян
+Boot sequence initiated...	Идёт загрузка...
+=[ Arrow Keys - Move Between Periods ]=	=[ Стрелки — переключение периодов ]=
+=[ Arrow Keys - Move Between Pages ]=	=[ Стрелки — переключение страниц ]=
+Missions used:\nFailure probability:	Миссий использовано:\nВероятность отказа:
+Gameplay [=============.......]	Игра     [=============.......]
+Audio    [======..............]	Аудио    [======..............]
+Art:     [=============.......]	Арт:     [=============.......]
+Switch to [W]eekly Leaderboard	Переключить на [W] таблицу недели
+Daily Leaderboard - xx/xx/xxxx	Таблица дня - xx/xx/xxxx
+[A-I] = INSTALL FROM INVENTORY	[A-I] = УСТАНОВИТЬ ИЗ ИНВЕНТАРЯ
+Outpost - Requires Transporter	Аванпост - нужен транспортер
+> console text goes here...\n> 	> текст консоли...\n> 
+[ARROWS] = MOVE BETWEEN LISTS	[СТРЕЛКИ] = МЕЖДУ СПИСКАМИ
+[ENTER] = SHOW AVAILABLE MODS	[ENTER] = ПОКАЗАТЬ МОДИФИКАЦИИ
+[CTRL] + [ENTER] = QUICK SWAP	[CTRL] + [ENTER] = БЫСТРЫЙ ОБМЕН
+Press [ENTER] To Continue...	Нажмите [ENTER] для продолжения...
+Press [Enter] To Board Ship	Нажмите [Enter] для высадки
+[ENTER] = PRINT TO CONSOLE	[ENTER] = ВЫВЕСТИ В КОНСОЛЬ
+no available statistics...	нет доступной статистики...
+> VIEW VIDEO DOCUMENTATION	> СМОТРЕТЬ ВИДЕОИНСТРУКЦИЮ
+> SCAN FOR VIRUSES\n\n> VIEW VIDEO DOCUMENTATION\n\n> %*)!@(#$@*#$(&&\n\n	> ПРОВЕРИТЬ НА ВИРУСЫ\n\n> СМОТРЕТЬ ВИДЕОИНСТРУКЦИЮ\n\n> %*)!@(#$@*#$(&&\n\n
+Clear [B]est Days Survived	Очистить [B] рекорд дней
+Drone Upgrades Used Stats	Статистика улучшений дронов
+Propulsion Fuel Collected	Топлива двигателя собрано
+[1-5] = UNINSTALL UPGRADE	[1-5] = СНЯТЬ УЛУЧШЕНИЕ
+[PGUP/DOWN] = CHANGE PAGE	[PGUP/DOWN] = СТРАНИЦА
+Ship Upgrades Used Stats	Статистика улучшений корабля
+[!CTRL] = EXIT SWAP MODE	[!CTRL] = ВЫЙТИ ИЗ ОБМЕНА
+[ENTER] = SWAP HILIGHTED	[ENTER] = ОБМЕН ВЫБРАННОГО
+Total Entires: 00000000	Всего записей: 00000000
+MISFITS BIOS v 5.1 ROOT	MISFITS BIOS v 5.1 ROOT
+open constellation list	открыть список созвездий
+[CTRL+R] = RENAME DRONE	[CTRL+R] = ПЕРЕИМЕНОВАТЬ ДРОНА
+[ENTER] = BUY/SELL ITEM	[ENTER] = КУПИТЬ/ПРОДАТЬ
+[ENTER] = SWAP SELECTED	[ENTER] = ОБМЕН ВЫБРАННОГО
+Installed Ship Upgrades	Установленные улучшения корабля
+Dev Progress (Alpha): 	Прогресс разработки (Alpha): 
+Boarding Configuration	Конфигурация высадки
+[ENTER] = SWAP UPGRADE	[ENTER] = ОБМЕН УЛУЧШЕНИЯ
+-[ icons turned off ]-	-[ значки выключены ]-
+Accessing database...	Доступ к базе данных...
+Press [ESC] to reboot	Нажмите [ESC] для перезагрузки
+[F]riends Leaderboard	[F] таблица друзей
+Press [ESC] to cancel	Нажмите [ESC] для отмены
+Duskers Boot Utility	Спасательный терминал
+Enemies Killed Stats	Статистика убитых врагов
+[ESC] = BACK / CLOSE	[ESC] = НАЗАД / ЗАКРЫТЬ
+[1-7] = SELECT DRONE	[1-7] = ВЫБРАТЬ ДРОНА
+[ENTER] = BOARD SHIP	[ENTER] = ВЫСАДИТЬСЯ
+Upgrade Slots: 4 (1)	Слотов улучшений: 4 (1)
+Jump Fuel Collected	Топлива прыжка собрано
+Waiting for Data...	Ожидание данных...
+Launching May 18th\n	Запуск 18 мая\n
+[E] = EXECUTE QUEUE	[E] = ВЫПОЛНИТЬ ОЧЕРЕДЬ
+Halloween edition!	Хэллоуинское издание!
+> SCAN FOR VIRUSES	> ПРОВЕРИТЬ НА ВИРУСЫ
+Long Range Scanner	Дальний сканер
+Global Leaderboard	Глобальная таблица
+Ship Configuration	Конфигурация корабля
+[DOWN] = CONFIGURE	[DOWN] = НАСТРОИТЬ
+[A-X] = QUICK SWAP	[A-X] = БЫСТРЫЙ ОБМЕН
+[1-3] = QUICK SWAP	[1-3] = БЫСТРЫЙ ОБМЕН
+[Enter] Commandeer	[Enter] Захватить
+[ALT + V] Validate	[ALT + V] Проверить
+Jump to [C]urrent	Прыгнуть к [C] текущему
+System or Cluster	Система или кластер
+Infestation types	Типы заражений
+[ARROWS] = SELECT	[СТРЕЛКИ] = ВЫБРАТЬ
+Ship Type Warning	Предупреждение о типе корабля
+Hints...\nwraptext	Подсказки...\nwraptext
+<Craft Jump Fuel>	<Собрать топливо прыжка>
+Commandeer Vessel	Захватить судно
+Autotrade ###	Автоторговля ###
+[S]hip config	[S]хема корабля
+Known Systems	Известные системы
+=[ no data ]=	=[ нет данных ]=
+Current Ship:	Текущий корабль:
+Modifications	Модификации
+Active Drones	Активные дроны
+Hold Capacity	Вместимость трюма
+Ship Upgrades	Улучшения корабля
+P-FUEL Charge	Заряд P-топлива
+!QUARANTINE!	!КАРАНТИН!
+Ship Upgrade	Улучшение корабля
+Remote Power	Дистанционное питание
+[1] Universe	[1] Вселенная
+[O]bjectives	[O]бъекты-цели
+Alias Editor	Редактор алиасов
+[Esc] Cancel	[Esc] Отмена
+INITIALIZING	ЗАГРУЗКА
+Drones Lost	Потеряно дронов
+[N]ext Page	[N] След. страница
+Transporter	Транспортер
+[P]rev Page	[P] Пред. страница
+[Z] = CLOSE	[Z] = ЗАКРЫТЬ
+Patrol Bots	Патрульные боты
+System Name	Название системы
+Propulsion:	Двигатель:
+<more pgup>	<ещё pgup>
+[esc] Close	[esc] Закрыть
+<Generator>	<Генератор>
+Title Text	Заголовок
+Teleporter	Телепортер
+Speedboost	Ускорение
+Base Stats	Базовая статистика
+[3] System	[3] Система
+[2] Galaxy	[2] Галактика
+Propulsion	Двигатель
+Ship class	Класс корабля
+Interface	Интерфейс
+Stargates	Звёздные врата
+Derelicts	Заброшенные корабли
+Version A	Версия A
+Main Menu	Главное меню
+Generator	Генератор
+Universes	Вселенные
+Dronename	Имя дрона
+Your ship	Ваш корабль
+[E]xecute	[E] выполнить
+Inventory	Инвентарь
+Jump Fuel	Топливо прыжка
+Ship Name	Название корабля
+Your Ship	Ваш корабль
+[NO NAME]	[БЕЗ ИМЕНИ]
+Galaxies	Галактики
+Disabled	Выключено
+Outposts	Аванпосты
+Upgrades	Улучшения
+Surveyor	Обследователь
+Comments	Комментарии
+Page 1/2	Страница 1/2
+Slot 001	Слот 001
+<Gather>	<Собрать>
+Visited:	Посещено:
+Reserves	Резерв
+Set View	Вид
+Distance	Расстояние
+<Create>	<Создать>
+Derelict	Заброшенный корабль
+Grey goo	Серая слизь
+Systems	Системы
+Current	Текущий
+(empty)	(пусто)
+Stealth	Невидимость
+[B]ack\t	[B] Назад\t
+[C]lear	[C] Очистить
+Upgrade	Улучшение
+Objects	Объекты
+Visited	Посещено
+[N]otes	[N] Заметки
+PREDICT	ПРОГНОЗ
+console	консоль
+Shield	Щит
+Brutes	Громилы
+Slimes	Слизни
+Motion	Движение
+Gather	Собрать
+Swarms	Рои
+Sensor	Датчик
+Drones	Дроны
+Turret	Турель
+Player	Игрок
+Scrap:	Металлолом:
+Jumps:	Прыжков:
+[L]ogs	[L]оги
+[NAME]	[ИМЯ]
+Total	Всего
+Sonic	Звук
+Score	Результат
+Scrap	Металлолом
+Probe	Зонд
+<Tow>	<Буксировка>
+Queue	Очередь
+Stats	Статистика
+Class	Класс
+Rank	Ранг
+Time	Время
+Best	Рекорд
+Fuel	Топливо
+Scan	Скан
+Mine	Мина
+Stun	Оглушение
+Trap	Ловушка
+Lure	Приманка
+Ship	Корабль
+Used	Использовано
+Pry	Вскрытие
+Tow	Буксир
+All	Все
+Yes	Да
+Age	Возраст
+Max	Макс.
+max	макс.
+<description>	<описание>
+Enter text...	Введите текст...
+Description Text	Текст описания
+This is a modification	Это модификация
+Modification 001	Модификация 001
+upgrade [10/10]	улучшение [10/10]
+<more pgdown>	<ещё pgdown>
+Help text...	Текст справки...
+Known Systems:	Известные системы:
+Scrap Capacity	Вместимость металлолома
+Change Loadout	Сменить экипировку
+Boarding Drones	Дроны высадки
+Reserve Drones	Резервные дроны
+Trading Posts	Торговые посты
+Visited Stats	Статистика посещений
+Days Survived	Прожито дней
+Player Deaths	Смерти игрока
+Power Manager	Управление питанием
+Duskers Stats	Статистика Duskers
+[D]rone Config	[D] Дроны
+[ESC] = CLOSE	[ESC] = ЗАКРЫТЬ
+[ARROWS] = SWAP	[СТРЕЛКИ] = ОБМЕН
+[C] = CLEAR QUEUE	[C] = ОЧИСТИТЬ ОЧЕРЕДЬ
+[C]ommand List	[C] Список команд
+[CTRL + S] Save	[CTRL + S] Сохранить
+[No Name]	[Без имени]
+[T]ravel	[T] Перелёт
+RECOMENDED COMMAND	РЕКОМЕНДУЕМАЯ КОМАНДА
+Scrap Collected	Металлолома собрано
+Space Station A	Космическая станция A
+Upgrade Slots: 0	Слотов улучшений: 0
+[M]odifications	[M] Модификации

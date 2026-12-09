@@ -1,0 +1,31 @@
+При использовании разных переменных для ссылки на один и тот же тип
+	объекта повторы исключаются.
+* Примечание: здесь перечислен ряд заброшенных кораблей в текущей
+*   системе и ряд систем в текущей галактике.
+*   Я добавил много, так что последние должны
+*   быть "#ERR", означая, что уникальные записи кончились
+* Этот случай использования редок, и я хотел
+*  доказать логику, а не показать реальный
+*  пример :)
+
+[Derelict_1:this.this]
+[Derelict_2:this.this]
+[Derelict_3:this.this]
+[Derelict_4:this.this]
+[Derelict_5:this.this]
+[Derelict_6:this.this]
+[Derelict_7:this.this]
+[Derelict_8:this.this]
+[Derelict_9:this.this]
+
+Посещённые системы в этой галактике
+
+[System_1:this#Visited=True]
+[System_2:this#Visited=True]
+[System_3:this#Visited=True]
+[System_4:this#Visited=True]
+[System_5:this#Visited=True]
+[System_6:this#Visited=True]
+[System_7:this#Visited=True]
+[System_8:this#Visited=True]
+[System_9:this#Visited=True]

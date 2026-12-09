@@ -1,0 +1,63 @@
+[I]gnore	[I] Игнорировать
+[Y]es	[Y] Да
+[C]ancel	[C] Отмена
+[R]andom	[R] Случайно
+[S]ame	[S] Тот же
+[S]ave	[S] Сохранить
+[R]evert	[R] Откатить
+[V]alidate	[V] Проверить
+Semicolon [ ; ]	Точка с запятой [ ; ]
+CTRL + PLUS [ + ]	CTRL + ПЛЮС [ + ]
+CTRL + MINUS [ - ]	CTRL + МИНУС [ - ]
+///[JIL]: Holmes Algorithm: uninstalled	///[JIL]: Алгоритм Холмса: удалён
+[S]end	[S] Отправить
+[R]eady!!	[R] Готово!!
+[T]ravel	[T] Перелёт
+[V]iew	[V] Обзор
+[J]ump	[J] Прыжок
+[R]eturn	[R] Назад
+[B]oard	[B] Высадка
+ [ empty ]	 [ пусто ]
+C[o]mmandeer	[O] Захватить
+[S]lime	[S] Слизень
+Ch[a]llenge	[A] Испытания
+[O]ptions	[O] Настройки
+[S]tats	[S] Статистика
+C[r]edits	[R] Титры
+[E]xit	[E] Выход
+[A]udio...	[A] Аудио...
+[S]kin...	[S] Тема...
+[G]raphical...	[G] Графика...
+[D]ifficulty...	[D] Сложность...
+[R]eset	[R] Сброс
+[R]estart	[R] Перезапуск
+[C]ontinue	[C] Продолжить
+[S]upport	[S] Поддержка
+[R]etry	[R] Повторить
+[B]ack	[B] Назад
+[R]efresh	[R] Обновить
+Ammunition	Боеприпасы
+Blockading	Блокада
+Classified	Засекречено
+Demolitions	Подрывные работы
+Electronics	Электроника
+Espionage	Шпионаж
+Exploration	Исследование
+Intelligence	Разведка
+Reconnaisance	Наблюдение
+Recycling	Переработка
+Refinery	Перерабатывающий комплекс
+Shipbreaker	Разборка судов
+Inconclusive	Неопределённо
+Unknown	Неизвестно
+stable	стабильный
+volatile	неустойчивый
+hazardous	опасный
+fatal	фатальный
+<n/a>	<н/д>
+{_random.Next(3, 20)} scientists	{_random.Next(3, 20)} учёных
+{_random.Next(10, 91)} prisoners	{_random.Next(10, 91)} заключённых
+Vent	Вентиляция
+ (Destroyed)	 (Разрушено)
+[E]xecute	[E] Выполнить
+[C]lear	[C] Очистить

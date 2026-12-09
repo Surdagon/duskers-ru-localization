@@ -1,0 +1,29 @@
+Использование переменных относительно местоположения
+
+*****
+Текущая галактика: 	[Galaxy:this]
+Текущая система:		[System:this.this]
+Текущее подземелье:	[Derelict:this.this.this]
+    
+*      (примечание: поскольку 'this.this.this' указывает на текущее
+*       подземелье, пока используете 'Derelict' или 'Outpost' или 
+*       'Trading', покажет правильную информацию независимо
+*       от типа подземелья)
+
+Ещё один корабль в этой системе:	'[Derelict_other:this.this]'
+
+Любая система в текущей галактике:
+	'[System_1:this]'		'[System_2:this.?]'		'[System_3:this.any]'
+Любой корабль в указанных выше системах: 
+	'[Derelict_1:this.System_1]'		'[Derelict_2:?.System_2]'		'[Derelict_3:any.System_3]'
+
+Затем используйте следующую случайную галактику:	[Galaxy_1]
+Любая система в указанной галактике: 			[System_4:Galaxy_1]
+Любой корабль где угодно в галактике:				[Derelict_4:Galaxy_1]
+Любой корабль в указанной Galaxy.System:		[Derelict_5:Galaxy_1.System_4]
+
+Примечание: '?' и 'any' — одно и то же:
+	System в ЛЮБОЙ галактике:
+		'[System_Random1:?]' ИЛИ '[System_Random2:any]'
+		Можно также: '[System_Random3:?.?]' ИЛИ '[System_Random4:any.any]'
+		Или даже: '[System_Random5:?.any.?]'

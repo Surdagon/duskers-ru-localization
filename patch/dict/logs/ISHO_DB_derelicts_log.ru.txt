@@ -1,0 +1,8 @@
+[R]
+[Отрывок...]
+1243	ISHO	[Derelict_1:any.any#DEFNAME=Medical]	[System_1:Derelict_1] System	[Galaxy_1:Derelict_1] Galaxy
+1245	ISHO	[Derelict_2:any.any#DEFNAME=Medical]	************	[Galaxy_2:Derelict_2] Galaxy
+1248	ISHO	[Derelict_3:any.any#DEFNAME=Medical]	[System_3:Derelict_3] System	***************
+[...Отрывок]
+{/Отрывок из базы данных судов CIC
+Относится из-за местоположений медицинских судов ISHO}

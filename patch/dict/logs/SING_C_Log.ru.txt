@@ -1,0 +1,20 @@
+[r]
+С одобрением кросс-флотной установки ИИ-мониторинговых систем следующие исследовательские программы на судах MUTEKI откроются вновь в соответствии с развертыванием:  
+ 
+>Суда программы Sovereign Research:  
+	[Derelict_1:any.any#AI=1]  ([System_1:Derelict_1] System,  [Galaxy_1:System_1])
+	[Derelict_2:any.any#AI=1]  ([System_2:Derelict_2] System,  [Galaxy_2:System_2])
+ 
+>Суда программы Genie Res{earch}: 
+	[Derelict_4:any.any#AI=2]  ([System_4:Derelict_4] System,  [Galaxy_4:System_4])
+	[Derelict_5:any.any#AI=2]  ([System_5:Derelict_5] System,  [Galaxy_5:System_5])
+	[Derelict_6:any.any#AI=2]  ([System_6:Derelict_6] System,  [Galaxy_6:System_6])
+ 
+>Суда программы Oracle Research: 
+	[Derelict_7:any.any#AI=3:!DEFCLASS=A]  ([System_7:Derelict_7] System,  [Galaxy_7:System_7])
+	[Derelict_8:any.any#AI=3:!DEFCLASS=A]  ([System_8:Derelict_8] System,  [Galaxy_8:System_8])
+	[Derelict_9:any.any#AI=3:!DEFCLASS=A]  ([System_9:Derelict_9] System,  [Galaxy_9:System_9])
+ 
+*Примечание: все сообщения судов должны архивироваться, как запрошено советом в их мандате.  
+
+{/Обнаружено несколько классификаций ИИ: «Sovereign», «Genie» и «Oracle». Представлено как дополнение: дальнейший план действий определить невозможно.}

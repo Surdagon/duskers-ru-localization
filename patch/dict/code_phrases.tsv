@@ -1,0 +1,1349 @@
+Dormant drone	Спящий дрон
+New Update Video	Видео обновления
+There's been an update since you last played, here's a video describing the update	Было обновление с вашего последнего запуска — видео об обновлении
+[O]pen Video	[O] Открыть видео
+Link Opened	Ссылка открыта
+The link has been opened in your default browser...	Ссылка открыта в браузере по умолчанию...
+use 'dock {0}' from schematic view to re-dock your\r\nship to airlock {0}.  'help dock' for more info	'dock {0}' из схемы — перешвартоваться к шлюзу {0}. 'help dock' — справка
+You can use the toggle command '{0}' instead of\r\n'	Можно использовать команду переключения '{0}' вместо\r\n'
+use 'exit' to return to mothership	'exit' — возврат к материнскому кораблю
+try 'gather all' to gather multiple scrap and/or\nfuel	'gather all' соберёт несколько металлоломов и/или\nтоплива
+use 'motion' in schematic view to ensure unexplored\r\nrooms are safe	'motion' на схеме проверяет неизведанные\r\nкомнаты на безопасность
+try 'navigate {0}' from the schematic view\r\n'help navigate' for more info	попробуйте 'navigate {0}' со схемы\r\n'help navigate' — справка
+All objects in this system have been explored.\nPress [2] or [SPACE] to view other systems.	Все объекты системы исследованы.\n[2] или [SPACE] — другие системы.
+///[JIL]: stargate successfully mapped, {0}\nmore required for triangulation of 'PX30'	///[JIL]: врата картографированы, для 'PX30' нужно ещё {0}
+Open airlock to derelict vessel to begin mission: \r\nType 'a1' or 'open a1'	Откройте шлюз к заброшенному кораблю: \r\nВведите 'a1' или 'open a1'
+use 'remote {0}' to remotely power the generator\r\n'help remote' for more info	'remote {0}' дистанционно запитывает генератор\r\n'help remote' — справка
+use 'reroute' to reroute a power around a ship\r\n'help reroute' for more info	'reroute' перенаправляет питание по кораблю\r\n'help reroute' — справка
+Access the [M]odifications menu to use scrap\r\nto modify or repair equipment and drones	Меню [M]одификаций: металлолом на ремонт и модификации\r\nоборудования и дронов
+To exit: Return all drones to docking bay (r1)\r\n'navigate 1 2 3 r1 or navigate all r1'	Выход: все дроны в стыковочный отсек (r1)\r\n'navigate 1 2 3 r1 или navigate all r1'
+Different ship types have different tendencies.\r\nFor example, Space Stations tend to have more\r\nfuel than other types...	Типы кораблей разные.\r\nНапример, на космических станциях обычно больше\r\nтоплива...
+Use [S]hip Config menu to install new ship\r\nupgrade	[S]хема корабля: ставьте новые улучшения\r\nкорабля там
+Your current ship is taking wear. Consider\ntrying to 'commandeer' another vessel before it\ndeteriorates	Текущий корабль изнашивается. Рассмотрите\n'commandeer' другого судна, пока не развалился
+Use <space> key to toggle between drone and schematic\r\nview	<space> переключает вид дрона и схемы\r\n
+Use [space] or [3] key to inspect a system	[space] или [3] — осмотр системы
+Docking to an Outpost would damage your ship.\r\nUse your transporter, instead! ex: transport 1 r2	Стыковка к аванпосту повредит корабль.\r\nИспользуйте транспортер! напр.: transport 1 r2
+Room {0} has a receiver in it!  Use 'transport 	В комнате {0} есть приёмник! Используйте 'transport
+ {0}'\r\nto transport drone 	 {0}'\r\nдля перевозки дрона 
+ to that room.  'help transport'\r\nfor more info	 в ту комнату. 'help transport'\r\n— подробности
+Try issuing commands from the schematic view	Попробуйте команды со схемы
+<color=#FF0000>New ship contains {0} fewer scrap than your old one</color>	<color=#FF0000>Новый корабль вмещает на {0} меньше металлолома</color>
+<color=#8ed0ff>New ship can hold {0} more scrap!</color>	<color=#8ed0ff>Новый корабль может держать на {0} больше металлолома!</color>
+\tNew Scrap Capacity: {0}	\tНовая вместимость металлолома: {0}
+>Ship Slot #{0} is deteriorating.</color> Break prob.: <color=	>Слот корабля #{0} разрушается.</color> Шанс поломки: <color=
+>Slot #{0} ceased functioning.</color>	>Слот #{0} перестал работать.</color>
+>'{0}' (Drone {1}) {2}!</color>	'{0}' (Дрон {1}) {2}!</color>
+'{0}' <color=#FFF000>Drone's Health Dropped</color> to {2} ({3}% remaining)	'{0}' <color=#FFF000>HP дрона упало</color> до {2} (осталось {3}%)
+ was in docking bay\n>    Stripping {0} upgrades then jettisoning into space:	 был в стыковочном отсеке\n>    Сначала снимаем улучшения {0}, затем сбрасываем в космос:
+<color=#FFF000>{0} Upgrade(s) Lost...</color>	<color=#FFF000>Улучшений потеряно: {0}...</color>
+<color=#FF0000>'{0}' (Drone {1}) Lost!</color>{2}	<color=#FF0000>'{0}' (Дрон {1}) потерян!</color>{2}
+<color=#8ed0ff>{0} Upgrade(s) Acquired...</color>	<color=#8ed0ff>Улучшений получено: {0}...</color>
+<color=#8ed0ff>Drone added to fleet!</color> ('{0}')	<color=#8ed0ff>Дрон добавлен во флот!</color> ('{0}')
+Harvesting upgrades off broken Drone ('{0}')...	Снимаем улучшения с разбитого дрона ('{0}')...
+>'{1}' deteriorating</color> on Drone #{0}. Break prob.: <color=	>'{1}' разрушается</color> на дроне #{0}. Шанс поломки: <color=
+>'{1}' ceased functioning</color> on Drone #{0}.	>'{1}' перестал работать</color> на дроне #{0}.
+<color=#FFF000>Upgrade Left Behind!</color> '{1}' on Drone #{0}'s	<color=#FFF000>Улучшение оставлено!</color> '{1}' на дроне #{0}
+<color=#8ed0ff>'{0}' upgrade added to Drone ('{1}')</color>	<color=#8ed0ff>улучшение '{0}' добавлено дрону ('{1}')</color>
+>'{1}' deteriorating</color> on '{0}' Ship Upgrade. Break prob.: <color=	>'{1}' разрушается</color> на улучшении корабля '{0}'. Шанс поломки: <color=
+>'{1}' ceased functioning</color> on '{0}' Ship Upgrade.	>'{1}' перестал работать</color> на улучшении корабля '{0}'.
+<color=#8ed0ff>Ship Upgrade Retrieved!</color> ('{0}')  Break prob.: <color=#8ed0ff>{1:0.00}%</color>	<color=#8ed0ff>Улучшение корабля получено!</color> ('{0}')  Шанс поломки: <color=#8ed0ff>{1:0.00}%</color>
+<color=#8ed0ff>Gained {0} Ship Upgrade Slot(s)!</color>	<color=#8ed0ff>Получен слот улучшения корабля: {0}!</color>
+<color=#FFF000>Lost {0} Ship Upgrade Slot(s)</color>	<color=#FFF000>Потерян слот улучшения корабля: {0}</color>
+<color=#8ed0ff>Non-hostile life form detected in the docking bay.</color>	<color=#8ed0ff>В стыковочном отсеке обнаружена дружественная форма жизни.</color>
+OK [O]	OK [O]
+Yes [Y]	Да [Y]
+No [N]	Нет [N]
+Cancel [C]	Отмена [C]
+Menu [M]	Меню [M]
+Restart [R]	Перезапуск [R]
+Filed to delete file!  Exception: {0}	Не удалось удалить файл! Исключение: {0}
+Could not parse line '{0}'.Invalid format.  Ex: command_name=command_text	Не разобрана строка '{0}'. Неверный формат. Пример: command_name=command_text
+Multiple entries found for {0}.  Ignoring all but the first entry.	Найдено несколько записей для {0}. Игнорируются все, кроме первой.
+Alias file not found: {0}	Файл алиасов не найден: {0}
+Filed to create file!  Exception: {0}	Не удалось создать файл! Исключение: {0}
+Error while writing file!  Exception: {0}	Ошибка записи файла! Исключение: {0}
+Unknown argument type provided: {0}	Неизвестный тип аргумента: {0}
+There's still a parameter in the alias command.  Shouldn't be possible.  Current command value: {0}	В команде алиаса остался параметр. Такого быть не должно. Текущее значение: {0}
+Msg From Dev to Player: The command you entered\nwas about to fail due to a known but unresolved\nbug, and we have 'manually' fixed it!\n\nWe don't yet know why this happens,\nso any information you can provide us that led\nto this message will help.\n\nSilence this message in the Options menu.	Сообщение разработчика игроку: введённая команда\nедва не упала из-за известного нерешённого\nбага, и мы 'вручную' её исправили!\n\nПричина пока неизвестна,\nлюбая информация, приведшая\nк этому сообщению, поможет.\n\nОтключить сообщение можно в Options.
+Msg From Dev to Player: The command you entered\nwas about to fail due to a known but unresolved\nbug.  We have tried to manually correct it, but have failed,\nand the command won't work on this ship.\n\nWe don't yet know why this happens,\nso any information you can provide us will help.\n\nSilence this message in the Options menu.	Сообщение разработчика игроку: введённая команда\nедва не упала из-за известного нерешённого\nбага. Мы пытались исправить вручную, не вышло,\nкоманда на этом корабле не сработает.\n\nПричина пока неизвестна,\nлюбая подсказка поможет.\n\nОтключить сообщение можно в Options.
+Internal error processing command!!	Внутренняя ошибка обработки команды!!
+intercepted exception while processing command: {0}, {1}	Исключение при обработке команды: {0}, {1}
+Command not processed	Команда не обработана
+Unrecognized command: 	Неизвестная команда: 
+Related commands: 	Похожие команды: 
+use 'help' for list of known commands	'help' — список известных команд
+Multiple results found for '{0}' but no 'searchResponseMessage' method provided.  Ignoring command.  Provide that method to show the player a message.	Для '{0}' найдено несколько результатов, но нет 'searchResponseMessage'. Команда игнорируется.
+[ no desc ]	[ нет описания ]
+\n\t\tFor help with modifications see manual entry	\n\t\tСправка по модификациям — в руководстве
+No results found for '	Ничего не найдено по '
+\nNot Installed Upgrade Commands Follow:\n	\nДалее команды неустановленных улучшений:\n
+Main Menu	Главное меню
+Basic Commands	Основные команды
+Basic Controls	Основные клавиши
+Advanced Commands	Продвинутые команды
+Drone Upgrades	Улучшения дронов
+Ship Upgrades	Улучшения корабля
+Toggle between Drone and Schematic View	Переключение Drone/Schematic видов
+Switch to first drone in fleet	Первый дрон флота
+Switch to second drone in fleet	Второй дрон флота
+Switch to third drone in fleet	Третий дрон флота
+Switch to fourth drone in fleet	Четвёртый дрон флота
+Drive drone forward (Drone View) or pan schematic up (Schematic View)	Вперёд (Drone View) / схема вверх (Schematic View)
+Drive drone backward (Drone View) or pan schematic down (Schematic View)	Назад (Drone View) / схема вниз (Schematic View)
+Turn drone left (Drone View) or pan schematic left (Schematic View)	Влево (Drone View) / схема влево (Schematic View)
+Turn drone right (Drone View) or pan schematic right (Schematic View)	Вправо (Drone View) / схема вправо (Schematic View)
+Single-Quote [ ' ]	Одинарная кавычка [ ' ]
+Clear everything before the cursor in the command line	Очистить всё перед курсором в командной строке
+Jump to beginning of command line	Переход к началу командной строки
+Jump to end of command line	Переход к концу командной строки
+Delete the previous word in the command line	Удалить предыдущее слово в командной строке
+When viewing another system, this returns you to your current system\n\nWhen in a mission, this centers the Schematic View	В другом системе — возврат к текущей\n\nВ миссии центрирует схему
+Using Drone Names	Имена дронов
+Just about anywhere you specify the drone NUMBER you can use the drone NAME, instead.\n\nFor example:\n\tnavigate John r5\n\nNote that while the names do NOT auto-complete, you can use partial names, as well:\n\tgather Jo all	Вместо НОМЕРА дрона везде можно указать его ИМЯ.\n\nНапример:\n\tnavigate John r5\n\nИмена не дополняются, но можно сокращённые:\n\tgather Jo all
+Don't rely on Motion Sensor exclusively for exploration. Many other upgrades can be used by themselves or in tandem to safely explore derelicts	Не полагайтесь только на датчик движения. Многие другие улучшения поодиночке или вместе безопасно исследуют корабли
+In the options there are MANY difficulty options. Try adjusting some settings to make the game easier till you get the hang of things	В опциях МНОГО настроек сложности. Настройте полегче, пока не освоитесь
+It is a bad idea to open a door if you don't know if there are threats on the other side. There's another way to explore, take a moment to think it through	Плохая идея — открывать дверь, не зная, что за ней. Есть другой способ разведки, подумайте
+Take what you need and run. Trying to explore that last room might net you some scrap, or a fleet of dead drones.	Берите нужное и бегите. Последняя комната может дать металлолом — или флот мёртвых дронов.
+There are several ways to skulk about a ship, rarely is confronting a threat a good move.	Красться по кораблю можно по-разному, встреча с угрозой редко хороша.
+Ship Types	Типы кораблей
+Different ship types/classes/ages have different tendencies, both in terms of risks and rewards. Pay attention and let that help you choose which ship to board	Разные типы/классы/возраст кораблей — разные риски и награды. Внимательно выбирайте, куда высаживаться
+Safe Start	Безопасный старт
+The first room (and adjoining rooms with open doors) are safe initially and don't contain threats. Initially.	Первая комната (и соседние с открытыми дверями) поначалу безопасны и без угроз. Поначалу.
+Docking Bay	Стыковочный отсек
+Your docking bay can be used for more than cold storage, aided by the right upgrades.	Стыковочный отсек — не только холодный склад, с нужными улучшениями он полезен.
+Threats all behave differently. By learning their 'tells' and paying attention to the number of infestation types, you can deduce which are aboard. In turn you'll know, say, if it's safe to be in a room with a vent or not...	Угрозы ведут себя по-разному. Изучив их 'признаки' и число типов заражений, можно вычислить, кто на борту. Тогда ясно, скажем, безопасно ли быть в комнате с вентиляцией...
+Commandeering a ship can not only net you more ship upgrades (those permanently and securely installed), but more ship upgrade slots, scrap capacity (listed on system map or with 'status' command), fuel capacity (use 'info' command on fuel access point), and certain specialized ship upgrades. Likewise ships wear over time (see 'Ship Wear') and start to malfunction so keep an eye out for signs of wear (ship slots & ship schematic video feed).	Захват корабля даёт не только улучшения корабля (постоянно установленные), но и слоты улучшений, вместимость металлолома (карта системы или команда 'status'), топлива ('info' на точке топлива) и особые улучшения. Корабли изнашиваются со временем (см. 'Ship Wear') и начинают сбоить — следите за признаками износа (слоты и видеопоток схемы).
+Some scrap can only be revealed by scanning	Часть металлолома видно только сканированием
+Upgrade Wear	Износ улучшений
+Upgrades take wear upon initial activation during a mission. So if you don't use an upgrade it will not wear, and after initial use on a mission, additional uses do not cause significant wear.	Улучшения изнашиваются при первой активации за миссию. Без использования не изнашиваются, после первого использования износа почти нет.
+Ship Wear	Износ корабля
+Your ship will wear over time. Ship upgrade slots will deteriorate, as will the schematic view video feed. Commandeering another vessel is recommended as the new vessel will have less wear, and repairing slots and ship video feed can be cost prohibitive.	Корабль изнашивается со временем: слоты улучшений портятся, видеопоток схемы сбоит. Захват другого судна рекомендуется: у него меньше износ, а ремонт слотов и потока дорог.
+Semicolons can be used to execute more than one command on a single command line.  Example:\n\n> open d5; navigate 1 r4; navigate 3 r7\n\nCommands issued to the same drone will get executed serially (one after another). Other commands will execute in parallel (at the same time)\n\nExample: navigate 2 a1; generator; navigate 3; a1\n\nDrone 2 will not attempt to power it's generator until after navigating through a1, however drone 3 will immediately navigate\n\nDoor and Airlock commands are issued to the ship and happen in parallel (immediately)	Точка с запятой выполняет несколько команд в одной строке. Пример:\n\n> open d5; navigate 1 r4; navigate 3 r7\n\nКоманды одному дрону идут по очереди. Прочие — параллельно (одновременно)\n\nПример: navigate 2 a1; generator; navigate 3; a1\n\nДрон 2 не включит генератор, пока не пройдёт a1, а дрон 3 полетит сразу\n\nДвери и шлюзы управляются кораблём и действуют параллельно (немедленно)
+The alias file can be used to alias an entire command line with one keyword.  Example:\n\nend=navigate 1 2 3 4 r1\n\nType 'alias' into the command prompt to edit the file.\n\nYou can also add new aliases directly from the command prompt:\n\n> alias end=navigate 1 2 3 4 r1	Файл алиасов: вся строка одной ключевой фразой. Пример:\n\nend=navigate 1 2 3 4 r1\n\nВведите 'alias' в командной строке для правки файла.\n\nНовые алиасы можно прямо из командной строки:\n\n> alias end=navigate 1 2 3 4 r1
+Move backwards through console history.	Назад по истории консоли.
+Move forwards through console history.  Can be used to clear the input line of a partially entered command.	Вперёд по истории консоли. Можно очистить частично введённую команду.
+Clears the input line of a partially entered command from the console	Очищает частично введённую команду в консоли
+When visiting a ship, press the apostrophe (') character in the schematic view to toggle the icons on and off and see room numbers more easily in a crowded room.	На корабле в схеме клавиша апостроф (') вкл/выкл значки — номера комнат виднее в тесноте.
+Expand/Collapse the console window	Развернуть/свернуть консоль
+Increase console text size	Увеличить шрифт консоли
+Decrease console text size	Уменьшить шрифт консоли
+>== available modifications == </color>	>== доступные модификации == </color>
+>\n> Loading statistics	>\n> Загрузка статистики
+>\n>\n>===Mission Summary===\n>\n>\n> P-Fuel collected:          {5,4}\n> P-Fuel auto-harvested:     {6,4}\n> P-Fuel on Mothership:   {7,4}   [{13} (+{14})]\n>                         ====\n> Total P-Fuel:           {8,4}\n>\n> J-Fuel collected:          {9,4}\n> J-Fuel auto-harvested:     {10,4}\n> J-Fuel on Mothership:   {11,4}\n>                         ====\n> Total J-Fuel:           {12,4}\n>\n> Scrap collected:           {1,4}\n> Scrap auto-harvested:      {4,4}\n> Scrap on Mothership:    {2,4}\n>                         ====\n> Total Scrap:            {3,4}\n\n> Total Days Survived:    {0,4}\n	>\n>\n>===Сводка миссии===\n>\n>\n> Собрано P-топлива:          {5,4}\n> P-топлива автоподачей:     {6,4}\n> P-топлива на материнском:   {7,4}   [{13} (+{14})]\n>                         ====\n> Всего P-топлива:           {8,4}\n>\n> Собрано J-топлива:          {9,4}\n> J-топлива автоподачей:     {10,4}\n> J-топлива на материнском:   {11,4}\n>                         ====\n> Всего J-топлива:           {12,4}\n>\n> Собрано металлолома:           {1,4}\n> Металлолома автоподачей:      {4,4}\n> Металлолома на материнском:    {2,4}\n>                         ====\n> Всего металлолома:            {3,4}\n\n> Всего прожито дней:    {0,4}\n
+>\n>\n>===Mission Summary===\n>\n>\n> P-Fuel collected:          {0,4}\t(you now have {1,4})\n>\n> J-Fuel collected:          {2,4}\t(you now have {3,4})\n>\n> Scrap collected:           {4,4}\t(you now have {5,4}/{7})\n> \n> Days Survived:          {6,4}\n	>\n>\n>===Сводка миссии===\n>\n>\n> Собрано P-топлива:          {0,4}\t(сейчас: {1,4})\n>\n> Собрано J-топлива:          {2,4}\t(сейчас: {3,4})\n>\n> Собрано металлолома:           {4,4}\t(сейчас: {5,4}/{7})\n> \n> Прожито дней:          {6,4}\n
+>\n>\n> Running Diagnostics...	>\n>\n> Запуск диагностики...
+\n>** Diagnostics Readout **\n>\n	\n>** Диагностика **\n>\n
+> no data...\n	> нет данных...\n
+>\n>** Inventory Change Readout **\n>\n	>\n>** Изменения инвентаря **\n>\n
+>\n>===End of Summary===\n	>\n>===Конец сводки===\n
+\nRecommended Command	\nРекомендуемая команда
+Sensor Activated: 	Датчик активирован: 
+Sensor Deactivated: 	Датчик деактивирован: 
+Hint can show for moving from room {0} to {1}	Подсказка: переход из комнаты {0} в {1}
+Hint can show for moving from room {0} using door {1}	Подсказка: переход из комнаты {0} через дверь {1}
+Strategic Option - herd enemies into room(s): {0}\r\nor by opening door(s): {1}	Стратегически: гнать врагов в комнаты: {0}\r\nили открывая двери: {1}
+Strategic Option - herd enemies into one of\r\nthese rooms: {0}	Стратегически: гнать врагов в одну из\r\nкомнат: {0}
+Strategic Option - herd enemies into room: {0}	Стратегически: гнать врагов в комнату: {0}
+Strategic Option - herd enemies by opening of\r\nthese doors: {0}	Стратегически: гнать врагов, открывая\r\nдвери: {0}
+Strategic Option - herd enemies by opening door: {0}	Стратегически: гнать врагов, открывая дверь: {0}
+Strategic Option - open one of these doors\nto try to herd any enemies into a scannable room: {0}	Стратегически: открыть одну из дверей,\nчтобы загнать врагов в сканируемую комнату: {0}
+Strategic Option - open door '{0}' to try to herd any\nenemies out and into the scannable room '	Стратегически: открыть дверь '{0}', чтобы выгнать\nврагов в сканируемую комнату '
+Strategic Option - open one of these doors\nto try to herd any enemies into a scannable room: 	Стратегически: открыть одну из дверей\nи загнать врагов в сканируемую комнату: 
+Strategic Option - open door '{0}' to try to herd any\nenemies out and into a scannable room	Стратегически: открыть дверь '{0}', чтобы выгнать\nврагов в сканируемую комнату
+Can only use a motion sensor in a room.	Датчик движения работает только в комнате.
+Motion sensor has plumb wore out	Датчик движения окончательно вышел из строя
+: results inconclusive	: результат неясен
+Motion Sensors Activated	Датчики движения активированы
+Motion Sensors Deactivated	Датчики движения деактивированы
+Upgrade used - will suffer wear and tear at end of mission: {0}	Улучшение использовано — износится к концу миссии: {0}
+Turret disabled	Турель отключена
+turret gun disarmed	турель снята с боевого взвода
+turret gun armed	турель взведена
+turret gun: saftey activated	турель: предохранитель включён
+turret gun: saftey deactivated	турель: предохранитель выключен
+   {0} day(s) propulsion acquired (reserve)...	\t\t\tПолучено топлива двигателя на {0} дн. (в резерв)...
+   {0} jump cell(s) acquired...	\t\t\tПолучено ячеек прыжка: {0}...
+Scrap count: <color=#8ed0ff>	Металлолом: <color=#8ed0ff>
+Propulsion Fuel: <color=#8ed0ff>	Топливо двигателя: <color=#8ed0ff>
+Jump Fuel: <color=#8ed0ff>	Топливо прыжка: <color=#8ed0ff>
+Fuel access is destroyed	Топливный доступ разрушен
+Nothing to gather	Нечего собирать
+Scrap acquired	Металлолом получен
+Gathering fuel...	Сбор топлива...
+   Fuel Total: {0} P-Fuel, {1} J-Fuel	\t\t\tВсего топлива: {0} P, {1} J
+   No fuel acquired	\t\t\tТоплива не получено
+Done gathering fuel.	Сбор топлива завершён.
+Fuel gather terminated early	Сбор топлива прерван досрочно
+Generator deactivated	Генератор деактивирован
+Invalid argument: 	Неверный аргумент: 
+Generator is not responding	Генератор не отвечает
+Generator is non-functional	Генератор не работает
+No power inlets nearby	Входов питания рядом нет
+Generator activated\nView newly powered areas in schematic view	Генератор активирован\nНовые запитанные зоны — на схеме
+Interface disabled	Интерфейс отключён
+Scavenger Hunt Completed	Охота за головами завершена
+Congrats!\r\n\r\nYou have successfully completed our Alpha challenge by commandering an old ship to this research outpost, and logging in to a terminal.\r\n\r\nWhen you have completed this outpost, go to the Main Menu to find an unlocked menu item that you can use to let us know you beat the challenge!	Поздравляем!\r\n\r\nВы завершили альфа-испытание: захватили старый корабль к этому исследовательскому аванпосту и вошли в терминал.\r\n\r\nКогда закончите аванпост, в главном меню появится пункт — сообщите нам о победе!
+Interface is not powered	Интерфейс без питания
+Interface activated	Интерфейс активирован
+Interface deactivated	Интерфейс деактивирован
+///[JIL]: orbital scan executing, archiving results	///[JIL]: орбитальное сканирование, архивируем результаты
+Uploading data to mothership...	Загрузка данных на материнский корабль...
+Interface is Broken	Интерфейс сломан
+No terminals nearby	Терминалов рядом нет
+Lure attacked in Room 	Приманка атакована в комнате 
+Lure dropped	Приманка сброшена
+No lures available	Нет доступных приманок
+Picked up 	Подобрано 
+ lure(s)	 приманок
+Can't pickup: lure damaged.	Нельзя подобрать: приманка повреждена.
+No capacity for more lures	Нет места для ещё приманок
+Probe destroyed by ship defense	Зонд уничтожен защитой корабля
+Probe taking damage	Зонд получает урон
+Probe dropped	Зонд сброшен
+No probes available	Нет доступных зондов
+ probe(s)	 зондов
+No capacity for more probes	Нет места для ещё зондов
+Proximity mine detonated	Мина близкого действия взорвана
+Proximity mine dropped	Мина близкого действия сброшена
+No proximity mines available	Нет доступных мин
+ proximity mine(s)	 мин близкого действия
+No capacity for more proximity mines	Нет места для ещё мин
+invalid command.  Ex: pry 1 d23	Неверная команда. Пример: pry 1 d23
+door already open: 	дверь уже открыта: 
+specified door not found: 	Указанная дверь не найдена: 
+Quarantine Bypass	Обход карантина
+Allows boarding of quarantined ships, stations, and outposts	Позволяет высаживаться на корабли в карантине, станции и аванпосты
+Items needing repairs:	Предметы к ремонту:
+Nothing to repair	Нечего ремонтировать
+Not enough repair juice to fix all {0} broken items!	Не хватает ремонтной энергии на все {0} сломанных предмета!
+No items or too many items found for: 	Предметы не найдены или слишком много для: 
+Not enough repair juice to fix all {0} specified items!	Не хватает ремонтной энергии на все {0} указанных предмета!
+No more repair juice!	Ремонтная энергия кончилась!
+Scan Results: 	Результаты сканирования: 
+   Ship Upgrade: {0}{1}	\t\t\t Улучшение корабля: {0}{1}
+   No items of interest	\t\t\t Интересных предметов нет
+Sensor Triggered: 	Датчик сработал: 
+Sensor Un-Triggered	Датчик сброшен
+Sensor attacked in Room 	Датчик атакован в комнате 
+Sensor dropped	Датчик сброшен
+No sensors available	Нет доступных датчиков
+Sensor sent	Датчик отправлен
+Could not find space in the destination room for a Sensor	Не нашлось места датчику в целевой комнате
+Shield on Drone 	Щит на дроне 
+Shield deactivated	Щит деактивирован
+Shield activated	Щит активирован
+Sonic pulse deactivated	Звуковой импульс деактивирован
+Invalid arguments.  Usage: sonic [on, off]	Неверные аргументы. Использование: sonic [on, off]
+Stealth field deactivated	Поле невидимости деактивировано
+Stealth field activated	Поле невидимости активировано
+Stealth field is temporarily offline - cannot be activated	Поле невидимости временно офлайн — активировать нельзя
+Invalid argument(s) provided to 'stealth'.  Ex: stealth 1	Неверные аргументы 'stealth'. Пример: stealth 1
+Stun dropped	Оглушение сброшено
+No stun bombs available	Нет оглушающих бомб
+ proximity stun(s)	 оглушений
+No capacity for more proximity stuns	Нет места для ещё оглушений
+swarm turret armed	рой-турель взведена
+swarm turret disarmed	рой-турель снята
+swarm turret: saftey activated	рой-турель: предохранитель включён
+swarm turret: saftey deactivated	рой-турель: предохранитель выключен
+' is invalid in a teleport command	' недопустимо в команде телепорта
+Teleporter is unable to be used - recharging....	Телепортер на перезарядке...
+Can't teleport - pumping fuel	Нельзя телепортироваться — идёт накачка топлива
+No safe place found in room {0} to teleport '{1}'	Нет безопасного места в комнате {0} для телепорта '{1}'
+teleported Drone {0} to {1}	Дрон {0} телепортирован в {1}
+Sensor teleported	Датчик телепортирован
+No sensor found within range.	Датчика в радиусе нет.
+No room for a sensor found in the destination room - could not teleport.	В целевой комнате нет места датчику — телепорт не удался.
+Trap teleported	Ловушка телепортирована
+No trap found within range.	Ловушки в радиусе нет.
+No room for a trap found in the destination room - could not teleport.	В целевой комнате нет места ловушке — телепорт не удался.
+already in specified room	уже в указанной комнате
+could not locate room {0}	не нашёл комнату {0}
+invalid parameter count (expecting one)	Неверное число параметров (нужен один)
+Nothing to tow within range	Нечего буксировать в радиусе
+Could not locate: {0}	Не нашёл: {0}
+Too many arguments specified	Слишком много аргументов
+Towing {0}\r\nAll salvage must be placed in docking bay prior to departure.	Буксировка {0}\r\nВсё спасённое положите в стыковочный отсек до отлёта.
+Stopped towing	Буксировка остановлена
+Trap dropped	Ловушка сброшена
+No traps available	Нет доступных ловушек
+ trap(s)	 ловушек
+No capacity for more traps	Нет места для ещё ловушек
+Trap sent	Ловушка отправлена
+Could not find space in the destination room for a Trap	Не нашлось места ловушке в целевой комнате
+Traps detonated	Ловушки взорваны
+No traps detonated	Ловушки не взорваны
+Drone {0} ({1}) canceled navigation	Дрон {0} ({1}) отменил навигацию
+A closed door is blocking the path for Drone {0} ({1})	Закрытая дверь блокирует путь дрону {0} ({1})
+Cannot swap while moving	Нельзя менять улучшения на ходу
+Invalid use of 'swap'.\r\n	Неверное использование 'swap'.\r\n
+No drones nearby...	Рядом дронов нет...
+Source Drone (	Исходный дрон (
+) has more than 1 matching item:	) имеет больше 1 совпадающего предмета:
+No upgrade items matching '	Нет предметов, совпадающих с '
+' found on Source Drone 	' на исходном дроне 
+Target Drone (	Целевой дрон (
+' found on Target Drone 	' на целевом дроне 
+Can't move upgrade item to Drone 	Нельзя перенести улучшение на дрона 
+ to Drone 	 на дрона 
+ on Drone 	 на дроне 
+Drone {0} will self destruct in {1} seconds	Дрон {0} самоуничтожится через {1} сек.
+ no longer stunned	 больше не оглушён
+Video signal restored for Drone {0}	Видеосигнал дрона {0} восстановлен
+Lost video signal for Drone {0}	Видеосигнал дрона {0} потерян
+Drone {0} has gone tumbling out into space	Дрон {0} унесло в космос
+ is gathering fuel - cannot move	 собирает топливо — двигаться нельзя
+Active Drone: 	Активный дрон: 
+\nDrone Upgrade-Specific Commands:\n	\nКоманды улучшений дрона:\n
+ is not responding	 не отвечает
+navigating Drone {0} to {1}	ведение дрона {0} в {1}
+already in specified room.\r\n'help navigate' for usage.	уже в указанной комнате.\r\n'help navigate' — справка.
+navigating Drone 	ведение дрона 
+Not able to navigate Drone {0} to that destination.\r\n'help navigate' for usage.	Не могу направить дрона {0} туда.\r\n'help navigate' — справка.
+Door {0} is not connected to the current room.\r\n'help navigate' for usage.	Дверь {0} не связана с текущей комнатой.\r\n'help navigate' — справка.
+could not locate room/door {0}.\r\n'help navigate' for usage.	Не нашёл комнату/дверь {0}.\r\n'help navigate' — справка.
+invalid parameter count (expecting one).\r\n'help navigate' for usage.	Неверное число параметров (нужен один).\r\n'help navigate' — справка.
+Drone {0} is already destroyed.	Дрон {0} уже разрушен.
+Drone {0} is currently stunned.	Дрон {0} сейчас оглушён.
+   Safety precaution:\r\n     <color="#FF0000">re-enter the 'destruct' command</color> to confirm\n     executing it.	Предосторожность:\r\n     <color="#FF0000">повторите команду 'destruct'</color> для подтверждения\n     выполнения.
+Invalid value provided for 'destruct' command.\r\nMust be in the range of 1 to 60.  Set to: {0}	Неверное значение 'destruct'.\r\nДиапазон 1–60. Установлено: {0}
+Invalid use of 'destruct' command.  ex: 'destruct t3'	Неверное использование 'destruct'. Пример: 'destruct t3'
+ will self destruct in 	 самоуничтожится через 
+Canceled self destruct on Drone 	Самоуничтожение дрона 
+No slots free on Drone 	Нет свободных слотов на дроне 
+ - unable to loot.	 — мародёрка невозможна.
+Only 1 drone can be looted at a time	За раз можно мародёрствовать только одного дрона
+There are 	Есть 
+ drones nearby.  Specify one...	 дронов рядом. Укажите одного...
+\tUsage: loot [target]	\tИспользование: loot [цель]
+Looted a 	Взят предмет '
+ from Drone 	 у дрона 
+' found	' найден
+Usage: loot [item] [drone]	Использование: loot [предмет] [дрон]
+\tAvailable Items on Drone 	\tДоступные предметы на дроне 
+nothing to loot...	нечего мародёрствовать...
+Drone's slots are empty...	Слоты дрона пусты...
+ is not in this room	 не в этой комнате
+ is not dead, yet!	 ещё не мёртв!
+\r\n<b>Drone 	\r\n<b>Дрон 
+</b> Upgrades:	</b> Улучшения:
+\tNo installed upgrades	\tНет установленных улучшений
+Nothing to discard	Нечего выбрасывать
+Usage: discard [item]	Использование: discard [предмет]
+More than 1 matching items:	Совпало больше одного предмета:
+You don't have any matching items	Совпадающих предметов у вас нет
+Nothing to pickup	Нечего подбирать
+Drone cannot store that kind of item	Дрон не может хранить такой предмет
+No '{0}' upgrade on drone {1} ({2}).\r\nPlease select a drone with a '{0}' upgrade	У дрона {1} ({2}) нет улучшения '{0}'.\r\nВыберите дрона с '{0}'
+ taking damage	 получает урон
+Drone {0} was {1}	Дрон {0} был {1}
+Stealth terminated on '{0}' Drone	Стелс отключён на дроне '{0}'
+Sonic terminated on '{0}' Drone	Звук отключён на дроне '{0}'
+Communication repaired on Drone 	Связь дрона 
+ is no longer stunned	 больше не оглушён
+drone '{0}'	дрон '{0}'
+Cannot tow drone '{0}' because it is not dead	Нельзя буксировать дрона '{0}': он не мёртв
+Cannot tow drone '{0}' because it is destroyed	Нельзя буксировать дрона '{0}': он разрушен
+ self destructing	 самоуничтожается
+No Space in Inventory	Нет места в инвентаре
+You can only hold {0} items in your ship's inventory.  Discard some items to make room.	В инвентаре корабля только {0} предметов. Выбросьте что-нибудь для места.
+No such drone: 	Нет такого дрона: 
+ isn't responding...	 не отвечает...
+Cheat Mode Enabled	Чит-режим включён
+Cheat Mode Disabled	Чит-режим выключен
+ <color=#9ae2ff>{0}</color>	 <color=#9ae2ff>{0}</color>
+ is on the moving boarding ship\n    Wait until it completes docking	 на движущемся стыковочном корабле\n    Дождитесь окончания швартовки
+\nDrone upgrade commands can be entered from this view also.	\nКоманды улучшений дрона доступны и из этого вида.
+\texample: generator\n	\tпример: generator\n
+Global Drone	Глобальный дрон
+Detonated all traps	Все ловушки взорваны
+No traps to detonate	Нет ловушек для подрыва
+\tNo installed upgrades.	\tНет установленных улучшений.
+navigating drone {0} to room {1}, drone {2}'s current room	ведение дрона {0} в комнату {1} (комната {2})
+drone {0} is already in the same room ({1}) as drone {2}.\r\n'help navigate' for usage.	дрон {0} уже в той же комнате ({1}), что дрон {2}.\r\n'help navigate' — справка.
+done not found: 	цель не найдена: 
+.\r\n'help navigate' for usage.	.\r\n'help navigate' — справка.
+can't navigate a drone to itself.\r\n'help navigate' for usage.	нельзя направить дрона к самому себе.\r\n'help navigate' — справка.
+navigating drone {0} to drone {1}'s current location	ведение дрона {0} к текущей позиции дрона {1}
+ok, now you are just being silly\r\n'help navigate' for usage.	Ну вы уже дурачитесь\r\n'help navigate' — справка.
+source done not found: 	источник не найден: 
+target done not found: 	цель не найдена: 
+drone {0} is already in the same room ({1}) as drone {2}	дрон {0} уже в той же комнате ({1}), что дрон {2}
+No '{0}' on drone {1} ({2}).\r\nPlease specify a drone with a '{0}' upgrade	Нет '{0}' на дроне {1} ({2}).\r\nУкажите дрона с '{0}'
+Multiple drones can process command '{0}',\r\n please specify drone number. Eg: {0} 2 3	Команду '{0}' могут выполнить несколько дронов,\r\n укажите номер. Напр.: {0} 2 3
+Multiple drones can process command '{0}',\r\n please specify the specific drone number. Eg: {0} 2	Команду '{0}' могут выполнить несколько дронов,\r\n укажите конкретный номер. Напр.: {0} 2
+Deploy Slot 1	Слот развёртывания 1
+Deploy Slot 2	Слот развёртывания 2
+Deploy Slot 3	Слот развёртывания 3
+Deploy Slot 4	Слот развёртывания 4
+Alias File	Файл алиасов
+Validation Errors	Ошибки проверки
+There are {0} validation errors.	Ошибок проверки: {0}.
+There are {0} validation errors.\r\n\r\nReturn to the file to fix them?	Ошибок проверки: {0}.\r\n\r\nВернуться к файлу для исправления?
+Validation Errors - Duplicates	Ошибки проверки — дубли
+There are {0} duplicate key errors.\r\n\r\nOnly the first one will be available in the game.	Дублирующихся ключей: {0}.\r\n\r\nВ игре будет доступен только первый.
+There are {0} duplicate key errors.\r\n\r\nOnly the first one will be available in the game.\r\n\r\nReturn to the file to fix them?	Дублирующихся ключей: {0}.\r\n\r\nВ игре будет доступен только первый.\r\n\r\nВернуться к файлу для исправления?
+No Validation Errors	Ошибок проверки нет
+The file looks OK.\r\n\r\nKeep in mind that only the structure, and not the contents, have been evaluated.	Файл в порядке.\r\n\r\nПроверялась структура, а не содержимое.
+Error while writing alias file!  Exception: {0}	Ошибка записи файла алиасов! Исключение: {0}
+[CTRL + S] Save	[CTRL + S] Сохранить
+[ALT + S] Save	[ALT + S] Сохранить
+[ALT + V] Validate	[ALT + V] Проверить
+Boarding ship has docked	Стыковочный корабль пристыковался
+///[JIL]: scan successful, saving results	///[JIL]: сканирование успешно, результаты сохраняются
+///[JIL]: Holmes Algorithm: {0} seconds remaining...	///[JIL]: Алгоритм Холмса: осталось {0} сек...
+Airlock didn't close when detaching boarding vessel	Шлюз не закрылся при отстыковке корабля
+///[JIL]: Initiating Holmes Algorithm: 10 seconds remaining...	///[JIL]: Запуск алгоритма Холмса: осталось 10 секунд...
+///[JIL]: Holmes Algorithm: CANCELED!	///[JIL]: Алгоритм Холмса: ОТМЕНЁН!
+cannot dock to an Outpost - use 'transport' command	нельзя стыковаться к аванпосту — используйте 'transport'
+No location to dock at provided.  ex: dock d12	Не указана точка стыковки. Пример: dock d12
+An invalid value provided for the airlock: {0}	Неверное значение шлюза: {0}
+Already docked at airlock {0}!	Уже пристыковано к шлюзу {0}!
+   Safety precaution: <color="#FF0000">re-enter the 'dock' command</color>\n   to confirm detatching with the airlock unable to close.	Предосторожность: <color="#FF0000">повторите команду 'dock'</color>\n   для подтверждения отстыковки с незакрывающимся шлюзом.
+commencing re-docking procedure...	начало процедуры перешвартовки...
+Boarding ship is currently moving toward, or \r\ndocking at, another airlock.  Unable to accept this \r\ncommand at the moment.	Стыковочный корабль движется/стыкуется к другому шлюзу. Команда сейчас недоступна.
+Boarding Vessel	Стыковочный корабль
+Close airlock leading to room {0} to keep radiation\r\nout of derelict!	Закройте шлюз в комнату {0} от радиации\r\nвне корабля!
+Door {0} closed...	Дверь {0} закрыта...
+ship currently docking to <{0}>, open command not allowed	корабль стыкуется к <{0}>, команда open запрещена
+Door {0} is blocked	Дверь {0} заблокирована
+Airlock {0} has been destroyed	Шлюз {0} разрушен
+Door {0} has been destroyed	Дверь {0} разрушена
+Ship Defense	Защита корабля
+Defense in Room 	Защита в комнате 
+Couldn't start the tutorial - not found: {0}	Не удалось начать обучение — не найдено: {0}
+Created a {0}x{1} sized dungeon for '{2}'	Создан корабль {0}x{1} для '{2}'
+More ship upgrades installed than should be!!! Should be {0}, but is {1}	Установлено улучшений корабля больше нормы!!! Должно быть {0}, а стоит {1}
+>\r\n> Reconnecting to mothership...	>\r\n> Переподключение к материнскому кораблю...
+ is clear of infestations and safe for transport	 чист от заражений, безопасен для перевозки
+Main video signal restored.	Главный видеосигнал восстановлен.
+Main video signal lost.	Главный видеосигнал потерян.
+Main video signal weakening	Главный видеосигнал слабеет
+Invalid 'alias' command provided.  'alias name=value' format expected.\r\nUse 'help alias' for more information.	Некорректная команда 'alias'. Формат: 'alias name=value'.\r\nПодробно: 'help alias'.
+There is already an alias defined by the name of '{0}'.\r\nUse 'alias' to open the editor to edit an exiting command.	Алиас '{0}' уже определён.\r\nКоманда 'alias' открывает редактор для правки существующих команд.
+'{0}' command added.	Команда '{0}' добавлена.
+Switch views to use this feature.	Переключите вид для этой функции.
+ doors opened	 дверей открыто
+ doors didn't respond	 двери не ответили
+Warning: Did you mean a1 ("a one")?	Внимание: вы имели в виду a1 («а один»)?
+This warning will not appear again	Это предупреждение больше не появится
+Door not responding: 	Дверь не отвечает: 
+all doors to room '{0}' now open	все двери комнаты '{0}' теперь открыты
+Warning: opening airlock will depressurize room	Внимание: открытие шлюза разгерметизирует комнату
+Unsecured contents will be evacuated to space	Незакреплённое содержимое улетит в космос
+Re-issue command to open airlock	Повторите команду, чтобы открыть шлюз
+Door {0} already opened	Дверь {0} уже открыта
+Door not powered: 	Дверь без питания: 
+Invalid command provided.  ex: open d1	Некорректная команда. Пример: open d1
+'{0}' is a corrupted command	'{0}' — повреждённая команда
+ doors closed	 дверей закрыто
+all doors to room '{0}' now closed	все двери комнаты '{0}' теперь закрыты
+Door {0} already closed	Дверь {0} уже закрыта
+'close' is a corrupted command - can't toggle door closed	'close' повреждена — нельзя переключить дверь в закрытое
+Current drone is not in a room.	Текущий дрон не в комнате.
+Drone {0} is not in a room!	Дрон {0} не в комнате!
+Too many drones specified - can only provide one	Указано слишком много дронов — можно только одного
+Incorrect number of arguments specified	Неверное число аргументов
+Status of derelict ship:	Статус заброшенного корабля:
+<color=#FFF000> - QUARANTINED</color>	<color=#FFF000> - КАРАНТИН</color>
+ -{0} found in room {1}	 -{0} найдено в комнате {1}
+ -Infestation types detected: {0}	 -Типы заражений: {0}
+ -Hull integrity: {0}	 -Целостность корпуса: {0}
+ -Scrap Capacity: {0}	 -Вместимость металлолома: {0}
+'flag' command - invalid arguments provided.  Ex: 'flag r2 r3'	Команда 'flag' — неверные аргументы. Пример: 'flag r2 r3'
+Mission Time: {0:00}:{1:00}:{2:00}	Время миссии: {0:00}:{1:00}:{2:00}
+: Error Scanning	: Ошибка сканирования
+View scan results on schematic view	Результаты сканирования — на схеме корабля
+Defenses Activated	Защита активирована
+Defenses Deactivated	Защита деактивирована
+Look what you've done!!!	Вот что ты наделал!!!
+Listing all upgrades for all drones, dead or alive	Список всех улучшений всех дронов, живых и мёртвых
+\tLootable Drone, {0} ({1}): {2}	\tДрон на мародёрку, {0} ({1}): {2}
+Can't do that Tim, need to start from GalaxyMapScene ;-)	Нельзя так, Тим, начни с карты галактики ;-)
+Live enemies in the docking ship!	Живые враги в стыковочном корабле!
+Can commandeer - here are the stats: My Slots: {0}, Their Slots: {1}, My Upg Count: {2}, Their Upgrade Count: {3}	Можно захватывать — статистика: Наши слоты: {0}, Их слоты: {1}, Наши улучшения: {2}, Их улучшения: {3}
+Warning: conditions seem favorable to 'commandeer' derelict	Внимание: условия благоприятны для захвата ('commandeer')
+Re-issue command to exit	Повторите команду для выхода
+Warning: ship upgrade detected that can be salvaged.	Внимание: обнаружено улучшение корабля для спасения.
+Warning: lootable drone detected that can be salvaged.	Внимание: обнаружен дрон для спасения.
+Recommended: 'tow' back to docking bay	Рекомендуется: 'tow' в стыковочный отсек
+Cannot commandeer in a Daily Challenge!	Нельзя захватывать в ежедневном испытании!
+Cannot commandeer this type of vessel	Этот тип судна захватывать нельзя
+Cannot commandeer quanrentined vessels	Нельзя захватывать суда в карантине
+Cannot commandeer vessel:	Нельзя захватывать судно:
+Ship does not yet meet commandeer regulations\r\n'help commandeer' for more information	Судно пока не соответствует правилам захвата\r\n'help commandeer' — подробности
+Commandeer fail: {0} and {1} status	Захват не удался: {0} и {1} статус
+Dangerous radation is not properly contained	Опасная радиация не локализована должным образом
+Radiation has spread too much to salvage this derelict	Радиация слишком распространилась: этот корабль не спасти
+Derelict is {0}% radiated	Корабль заражён радиацией на {0}%
+For safety reasons all airlocks must be closed first	По технике безопасности сначала закройте все шлюзы
+dev command	dev-команда
+Commandeer fail: Door {0} is not containing radiation	Захват не удался: дверь {0} не удерживает радиацию
+Unable to bring back all found drones because that would exceed your 	Нельзя вернуть всех найденных дронов — превысит ваш 
+ maximum capacity\r\n\r\nThe following is the list of new drones that will be left behind (including any upgrades) if you continue:\n	 максимум\r\n\r\nНиже список новых дронов, которые останутся (вместе с улучшениями), если продолжить:\n
+\n\nProceed to leave?	\n\nПродолжить выход?
+Fleet Full	Флот заполнен
+There are {0} drone(s) not in the docking bay, and will be left behind.\n\nAre you sure you want to leave?	Дронов вне стыковочного отсека: {0}. Они будут оставлены.\n\nВыйти точно?
+Leave Drone(s) Behind?	Оставить дронов?
+Transporting items to docking bay first...	Сначала перевозим предметы в стыковочный отсек...
+Transfering objects from Collector...	Перенос объектов из коллектора...
+Upgrade used, and has a high enough probability of breaking ({0}%) testing to see if broke: {1}	Улучшение использовано, шанс поломки высок ({0}%) — проверяем: {1}
+Upgrade used but has a low probability of breaking ({0}%) so NOT testing to see if broke: {1}	Улучшение использовано, шанс поломки низок ({0}%) — НЕ проверяем: {1}
+Upgrade's break probability has been increased to: {0}% - {1}	Шанс поломки улучшения повышен до: {0}% - {1}
+Ship Upgrade used, and has a high enough probability of breaking ({0}%) testing to see if broke: {1}	Улучшение корабля использовано, шанс поломки высок ({0}%) — проверяем: {1}
+Ship Upgrade used but has a low probability of breaking ({0}%) so NOT testing to see if broke: {1}	Улучшение корабля использовано, шанс поломки низок ({0}%) — НЕ проверяем: {1}
+Ship Upgrade's break probability has been increased to: {0}% - {1}	Шанс поломки улучшения корабля повышен до: {0}% - {1}
+Slot has a low probability of breaking ({0}%) so NOT testing to see if broke: {1}	Слот редко ломается ({0}%) — НЕ проверяем: {1}
+Slot's break probability has been increased to: {0}% - {1}	Шанс поломки слота повышен до: {0}% - {1}
+ununstalled {0} items from my ship	снято улучшений с нашего корабля: {0}
+did not uninstall any upgrades from my ship	улучшения с нашего корабля не сняты
+ununstalled {0} items from other ship	снято улучшений с чужого корабля: {0}
+did not uninstall any upgrades from other ship	улучшения с чужого корабля не сняты
+other ship has {0} free slots	на чужом корабле свободно слотов: {0}
+installing my old installed upgrade to other ship, i:{0}	установка нашего старого улучшения на чужой корабль, i:{0}
+after installing the upgrade, other ship has {0} free slots	после установки на чужом корабле свободно слотов: {0}
+adding my old installed upgrade to player inventory, i:{0}, it was broken or other ship already has this upgrade type	старое улучшение — в инвентарь игрока, i:{0} (оно сломано или такой тип уже есть)
+end of section	конец секции
+installing other ship's old installed upgrade to other ship, i:{0}	установка чужого старого улучшения обратно на чужой корабль, i:{0}
+adding other ship's old installed upgrade to player inventory, i:{0}	чужое старое улучшение — в инвентарь игрока, i:{0}
+adding other ship's old installed upgrade to player inventory, i:{0}, other ship has no free slots	чужое старое улучшение — в инвентарь игрока, i:{0}, свободных слотов нет
+dungeon has {0} ship upgrades	на корабле улучшений: {0}
+removing player ship permanent upgrade	снятие постоянного улучшения игрока
+adding permanent upgrade from the dungeon to the player ship	добавление постоянного улучшения с корабля игроку
+Items found in {0}:	Предметы в {0}:
+\tAirlock: {0}\r\n\t   <use '{1}' to open/close airlock>	\tШлюз: {0}\r\n\t   <открыть/закрыть — '{1}'>
+\r\n\t   <use 'generator' to power>	\r\n\t   <запитать — 'generator'>
+\r\n\t   <use 'interface' to access>	\r\n\t   <доступ — 'interface'>
+\r\n\t   <controlled via ship access terminals>	\r\n\t   <управляется с корабельных терминалов>
+\r\n\t   <use 'gather' to access>	\r\n\t   <доступ — 'gather'>
+ (p-fuel charge max: 	 (макс. заряда p-топлива: 
+\t   <cannot use 'tow' on destroyed ship upgrade>	\t   <нельзя 'tow' разрушенное улучшение корабля>
+\t   <cannot use 'tow', upgrade permanently installed>	\t   <нельзя 'tow', улучшение установлено навсегда>
+\t   <cannot use 'tow', upgrade firmly installed>	\t   <нельзя 'tow', улучшение плотно установлено>
+\r\n\t   <use 'tow' to salvage back to docking bay>	\r\n\t   <'tow' для спасения в стыковочный отсек>
+ }<color=#8ed0ff>perm</color>{	 }<color=#8ed0ff>постоян.</color>{
+\tShip Upgrade: <color=#8ed0ff>{0}</color>{1}{2}	\tУлучшение корабля: <color=#8ed0ff>{0}</color>{1}{2}
+    Scrap ({0})\r\n\t   <use 'gather' to acquire>	\t    Металлолом ({0})\r\n\t   <собрать — 'gather'>
+\t   <cannot use 'tow' on destroyed drone, only disabled drones>	\t   <'tow' нельзя на разрушенного дрона, только на отключённых>
+\r\n\t   <use 'swap' to exchange upgrades>	\r\n\t   <'swap' для обмена улучшениями>
+\t<color=#8ed0ff>Drone {0} - {1}</color>{2}	\t<color=#8ed0ff>Дрон {0} - {1}</color>{2}
+\t<color=#8ed0ff>Drone - {0}</color>{1}	\t<color=#8ed0ff>Дрон - {0}</color>{1}
+\t(nothing found)	\t(ничего не найдено)
+Mission Started	Миссия началась
+Power Inlet	Вход питания
+Your generator has disconnected from the power inlet because the drone is too far away.	Генератор отключился от входа питания: дрон слишком далеко.
+Generator in Room 	Генератор в комнате 
+Access Terminal	Терминал доступа
+Access Granted: Ship Scanner	Доступ разрешён: Сканер корабля
+    new Command 'shipscan' availible	\t\t\t\tновая команда 'shipscan' доступна
+Access Granted: Ship Defenses	Доступ разрешён: Защита корабля
+    new Command 'defense' availible	\t\t\t\tновая команда 'defense' доступна
+Terminal in Room 	Терминал в комнате 
+Fuel Access Point	Точка доступа к топливу
+Fuel Access in Room 	Топливный доступ в комнате 
+due to contamination from 	из-за заражения от 
+Radiation has completely flooded room: 	Радиация полностью затопила комнату: 
+Venting radiation in room 	Сброс радиации в комнате 
+Completely vented radiation in room 	Радиация полностью сброшена в комнате 
+due to pipe rupture	из-за разрыва трубы
+due to direct space exposure	из-за прямой экспозиции в космос
+Room decontaminated: {0}	Комната деконтаминирована: {0}
+<no new items>	<нет новых предметов>
+New items found	Найдены новые предметы
+///[JIL]: Holzhauer scan executing, archiving results	///[JIL]: сканирование Холцауэра, архивируем результаты
+Radiation flooding room: {0}, {1}	Радиация затопляет комнату: {0}, {1}
+Begining decontamination of room: {0}	Начало деконтаминации комнаты: {0}
+Waypoint Room: 	Точка следования, комната: 
+Room {0} has been exposed to the outside	Комната {0} разгерметизирована наружу
+Probe lost	Зонд потерян
+No powered defenses turrets found	Запитанных турелей защиты не найдено
+...found {0} rooms.	...найдено комнат: {0}.
+invalid command.  Ex: terminal	Неверная команда. Пример: terminal
+No activated terminals support this command...	Активированные терминалы не поддерживают эту команду...
+     <color=#8ed0ff>shipscan</color> - scans nearby rooms	\t\t\t\t\t <color=#8ed0ff>shipscan</color> - сканирует близкие комнаты
+     <color=#8ed0ff>survey</color> - surveys ship	\t\t\t\t\t <color=#8ed0ff>survey</color> - обследует корабль
+     <color=#8ed0ff>interface list</color> - this list	\t\t\t\t\t <color=#8ed0ff>interface list</color> - этот список
+Mouse ScrollWheel	Колесо мыши
+PAN ON EDGES	ПАНОРАМА ПО КРАЯМ
+PAN ALWAYS	ПАНОРАМА ВСЕГДА
+Game Help	Игровая справка
+Door {0} is being attacked	Дверь {0} атакуют
+Scavenger Hunt Submission Form	Форма отправки Scavenger Hunt
+This form is available to you because you have completed our Alpha scavenger hunt!  We'd love to hear your thoughts of the game so far, as well as issues or things you'd like to see added in a future update...	Эта форма доступна, потому что вы прошли альфа Scavenger Hunt! Расскажите впечатления об игре, проблемах и пожеланиях на будущее...
+Email Address *	Адрес электронной почты *
+Comments (thoughts about the scavenger hunt, game in general, what you had for breakfast, etc)	Комментарии (мысли о scavenger hunt, игре вообще, завтраке и т.п.)
+Your Device ID: {0}	Ваш ID устройства: {0}
+Scavenger Hunt Winner	Победитель Scavenger Hunt
+Date: {0}\r\nName: {1}\r\nEmail: {2}\r\nInternal ID: {3}\r\n\r\nPlayer Comments:\r\n{4}	Дата: {0}\r\nИмя: {1}\r\nEmail: {2}\r\nВнутренний ID: {3}\r\n\r\nКомментарии игрока:\r\n{4}
+Submission Sent	Отправка выполнена
+Your information was successfully sent!	Информация успешно отправлена!
+Error Sending!	Ошибка отправки!
+There was an unexpected error while trying to send your information.\r\n\r\nPlease try again.  If you are unable to resolve this issue, please send us an email at duskers@misfitsattic.com\r\n\r\nError: {0}	Неожиданная ошибка отправки информации.\r\n\r\nПопробуйте ещё. Если не выходит, напишите на duskers@misfitsattic.com\r\n\r\nОшибка: {0}
+Cancel Submission?	Отменить отправку?
+You haven't yet sent us your information so that we can give you credit for the win.\r\n\r\nYou can still come back at a later point and try again.  Really return to the main menu?	Вы ещё не отправили информацию для зачёта победы.\r\n\r\nМожно вернуться позже и попробовать снова. Точно в главное меню?
+\nDistance: {0} day(s)	\nРасстояние: {0} дн.
+Difficulty: {0:N2}	Сложность: {0:N2}
+Infestation Types: {0}	Типы заражений: {0}
+Hull Type: {0}	Тип корпуса: {0}
+Difficulty List	Список сложности
+ - Infestation:\t\t{0:N2}\t(wt: {1:N2})	 - Заражение:\t\t{0:N2}\t(вес: {1:N2})
+ - Enemy Ratio:\t{0:N2}\t(wt: {1:N2})	 - Доля врагов:\t{0:N2}\t(вес: {1:N2})
+ - Vent Ratio:\t\t{0:N2}\t(wt: {1:N2})	 - Доля вентиляции:\t\t{0:N2}\t(вес: {1:N2})
+ - Hull:\t\t\t\t{0:N2}\t(wt: {1:N2})	 - Корпус:\t\t\t\t{0:N2}\t(вес: {1:N2})
+ - Transporter:\t{0:N2}\t(wt: {1:N2})	 - Транспортер:\t{0:N2}\t(вес: {1:N2})
+ - Asteroid:\t\t{0:N2}\t(wt: {1:N2})	 - Астероид:\t\t{0:N2}\t(вес: {1:N2})
+ - Door Fail:\t\t{0:N2}\t(wt: {1:N2})	 - Отказ дверей:\t\t{0:N2}\t(вес: {1:N2})
+ - Door Close:\t\t{0:N2}\t(wt: {1:N2})	 - Закрытие дверей:\t\t{0:N2}\t(вес: {1:N2})
+ - Door Chew:\t\t{0:N2}\t(wt: {1:N2})	 - Грызение дверей:\t\t{0:N2}\t(вес: {1:N2})
+There were {0} nodes found by difficulty alone, but they all failed the additional tests for a valid starting node.  We are rejecting the list filtered by difficulty and using the entire list of star systems.	По сложности нашлось узлов: {0}, но все не прошли проверку стартового узла. Отбрасываем отфильтрованный список и берём все системы.
+Based on number of hops, we have filtered the list of potential start up systems from {0} to {1}.  Best (longest) hop: {2}	По числу прыжков отфильтровали стартовые системы с {0} до {1}. Лучший (длиннейший) прыжок: {2}
+We didn't find any valid starting nodes where the player could travel a minimum of {0} hops - the best we found was {1} hops.  We are rejecting the list being filtered by # of potential hops.	Не нашлось стартовых узлов с минимумом {0} прыжков — лучший был {1}. Список по прыжкам отброшен.
+Couldn't assign a shortcut key!  Likely we've assigned all possible.  Current count: {0}	Не удалось назначить клавишу! Видимо, все заняты. Сейчас: {0}
+Screen Capture	Скриншот
+Many tips and commands are listed in the help menu.\n\nAccess this menu in the future from the pause menu, or directly from the console using 'help'.	Много советов и команд — в меню справки.\n\nПозже: пауза или консоль 'help'.
+Many helpful strategies are listed in the help menu.\n\nAccess this menu in the future from the pause menu, or directly from the console using 'help'.	Много полезных стратегий — в меню справки.\n\nПозже: пауза или консоль 'help'.
+Saved Galaxy Seed: {0}	Сид сохранённой галактики: {0}
+Are you sure?	Вы уверены?
+Initiate reset?	Начать сброс?
+Cheat Mode!!!	Чит-режим!!!
+Your Ship	Ваш корабль
+Create Ship Upgrades	Создать улучшения корабля
+Create Lots O' Scrap	Создать кучу металлолома
+Create Lots O' Rations	Создать кучу пайков
+Challenge Done!	Испытание пройдено!
+You, um...won!!!!\n\nHIGH SCORE! (why not)\n\nToo bad there's nothing after this :)	Вы... победили!!!!\n\nРЕКОРД! (почему бы нет)\n\nЖаль, дальше ничего нет :)
+\n- Missing transporter	\n- Нет транспортера
+\n- Missing quarantine bypass	\n- Нет обхода карантина
+\n- Can only board with a {0} ship type	\n- Высадка только на корабль класса {0}
+{0} Boarding Condition not Met	Условие высадки {0} не выполнено
+You are not able to board this {0} for the following reason(s):\n{1}	Нельзя высадиться на этот {0} по причинам:\n{1}
+Can't revisit this ship.	Этот корабль не перевыбрать.
+Travel to another ship or system to continue exploring...	Перелетите к другому кораблю или системе...
+Weekly Challenge Score	Результат еженедельного испытания
+Final score calculated as follows:\n\n - Scrap: \t\t\t{3, 5} ( {1, 3} * {2, 2} )\n - P-Fuel: \t\t\t{6, 5} ( {4, 3} * {5, 2} )\n - J-Fuel: \t\t\t{9, 5} ( {7, 3} * {8, 2} )\n - Drone HP: \t\t{12, 5} ( {10, 3} * {11, 2} )\n - Drones: \t\t\t{15, 5} ( {13, 3} * {14, 2} )\n - Drone Upgrades: \t{18, 5} ( {16, 3} * {17, 2} )\n - Ship Upgrades: \t{21, 5} ( {19, 3} * {20, 2} )\n - Stargate: \t\t{22, 5}\n\n - Total: \t\t\t{0, 5}	Итоговый счёт:\n\n - Металлолом: \t\t\t{3, 5} ( {1, 3} * {2, 2} )\n - P-топливо: \t\t\t{6, 5} ( {4, 3} * {5, 2} )\n - J-топливо: \t\t\t{9, 5} ( {7, 3} * {8, 2} )\n - HP дронов: \t\t{12, 5} ( {10, 3} * {11, 2} )\n - Дроны: \t\t\t{15, 5} ( {13, 3} * {14, 2} )\n - Улучшения дронов:\t{18, 5} ( {16, 3} * {17, 2} )\n - Улучшения корабля:\t{21, 5} ( {19, 3} * {20, 2} )\n - Звёздные врата:\t\t{22, 5}\n\n - Всего: \t\t\t{0, 5}
+Player is {0} days from target, but only has {1} rations!	До цели {0} дн., а пайков только {1}!
+Really Visit Another Ship?	Точно лететь к другому кораблю?
+You haven't yet boarded the ship you're docked at - are you sure you want to spend the fuel to travel to another?	Вы ещё не высаживались на текущий корабль — точно тратите топливо на перелёт?
+Propulsion Fuel Recharged	Топливо двигателя пополнено
+Everytime you jump between systems, your propulsion fuel recharges.\r\n\r\nNote: this does not apply to your reserve tank, displayed: [Propulsion: min/max (+reserve)]	При каждом прыжке между системами топливо двигателя пополняется.\r\n\r\nПримечание: резервный бак это не затрагивает: [Propulsion: min/max (+reserve)]
+Scrap: {0} days, Days Alive: {1}	Металлолом: {0} дн., прожито дней: {1}
+Days Alive: 	Прожито дней: 
+Distance: {0} day(s)	Расстояние: {0} дн.
+Ship Class: 	Класс корабля: 
+Infestation Types: 	Типы заражений: 
+Age: {0}, Infection Types: {1}	Возраст: {0}, типы инфекции: {1}
+Objects: {0}\nDistance: {1} day(s)	Объектов: {0}\nРасстояние: {1} дн.
+# Trading Posts: {0}	# Торговых постов: {0}
+Difficulty: {0:N4} - {1:N4}	Сложность: {0:N4} - {1:N4}
+>\n> Boot sequence initiated	>\n> Загрузка...
+Add {0} Bullets	Добавить {0} пуль
+adds turret ammo	добавляет патроны турели
+Add {0} Lures	Добавить {0} приманок
+adds lures	добавляет приманки
+Add {0} Proximity Mines	Добавить {0} мин близкого действия
+adds proximety mines	добавляет мины близкого действия
+Add {0} Motion Sensors	Добавить {0} датчиков движения
+adds motion sensors	добавляет датчики движения
+Add {0} Probes	Добавить {0} зондов
+adds probes	добавляет зонды
+Add {0} Repair Juice	Добавить {0} ремонтной энергии
+Add {0} Sensors	Добавить {0} датчиков
+adds sensors	добавляет датчики
+Add {0} Stun Mines	Добавить {0} оглушающих мин
+adds stun mines	добавляет оглушающие мины
+Add {0} Trap Mines	Добавить {0} ловушек
+adds trap mines	добавляет ловушки
+Recharge to full	Полная перезарядка
+one-time recharge of cannon	одноразовая перезарядка пушки
+Assemble Fuel	Собрать топливо
+Assemble a new gather upgrade	Собрать новое улучшение gather
+Assemble new Gather	Собрать новый Gather
+New Gather	Новый Gather
+Assemble a new generator upgrade	Собрать новое улучшение generator
+Assemble new Generator	Собрать новый Generator
+New Generator	Новый Generator
+Assemble a new tow upgrade	Собрать новое улучшение tow
+Assemble new Tow	Собрать новый Tow
+New Tow	Новый Tow
+one-time recharge of decontaminator	одноразовая перезарядка деконтаминатора
+Increase speed by 35%	Скорость +35%
+increases drone's speed	увеличивает скорость дрона
+Increase max HP by {0}	Макс. HP +{0}
+increases drone's maximum health	увеличивает макс. здоровье дрона
+Greatly increase probe HP	Сильно увеличивает HP зонда
+adds armor to the probe	добавляет зонду броню
+Magnetic clamp	Магнитный захват
+magnetically clamps item in room to prevent being pulled outside of ship	магнитно фиксирует предмет в комнате, чтобы не унесло наружу
+Selected item: 	Выбран предмет: 
+ (has mods)	 (есть модификации)
+Please select an inventory item to modify	Выберите предмет инвентаря для модификации
+You are about to scrap equipment before your first mission.\r\n\r\nAre you sure you want to do this?\r\n\r\nThis warning will not appear again...	Вы собираетесь разобрать оборудование на металлолом перед первой миссией.\r\n\r\nТочно?\r\n\r\nПредупреждение больше не покажется...
+Available Modifications	Доступные модификации
+Cost: {0} Scrap	Стоимость: {0} металлолома
+Gain: {0} Scrap	Прибыль: {0} металлолома
+Items To Assemble	Предметы для сборки
+Assembly Queue	Очередь сборки
+one-time recharge of overload	одноразовая перезарядка перегрузки
+Probes have stealth	У зондов есть невидимость
+adds a stealth modification to the probe	добавляет зонду модификацию невидимости
+Detect rooms with weak hulls	Обнаруживать комнаты со слабым корпусом
+Adds an overlay to the schematic of rooms most likely to be filled with radiation	Добавляет на схему оверлей комнат, вероятнее всего с радиацией
+Repairs the upgrade	Чинит улучшение
+repairs the upgrade back to full working order	восстанавливает улучшение полностью
+Repairs drone's video signal	Чинит видеосигнал дрона
+repairs the drone's failing video signal	восстанавливает падающий видеосигнал дрона
+repairs the drone back to full health	восстанавливает дрону полное здоровье
+Repair full HP {0}	Полный ремонт HP {0}
+Repair HP by {0}	Восстановить HP на {0}
+partially repairs the drone's health	частично восстанавливает здоровье дрона
+partially repairs the shield's health	частично восстанавливает щит
+Repairs a ship upgrade slot	Чинит слот улучшения корабля
+repairs the WORST, still working slot back to full health	восстанавливает ХУДШИЙ рабочий слот до полного HP
+Repairs a ship's schematic view	Чинит схему корабля
+if a ship's schematic view starts going out, this will repair it back to fully working state	если схема корабля начинает сбоить, восстанавливает её полностью
+Convert into scrap	Переработать в металлолом
+this item is converted to scrap that can be used to perform other modifications	предмет превращается в металлолом для других модификаций
+Scrap Pile	Груда металлолома
+Radiation-proof shield	Щит, устойчивый к радиации
+protects shield from radiation (no damage)	защищает щит от радиации (без урона)
+Shield recharges but has lower health	Щит перезаряжается, но слабее
+adds an auto-charge mod to the shield at the expense of a lower maximum health	добавляет щиту автозаряд ценой меньшего макс. HP
+one-time recharge of sonic	одноразовая перезарядка звука
+Lasts shorter but recharges very quick	Короче, но перезарядка очень быстрая
+adds a flash-charge mod to the stealth upgrade at the expense of a lower stealth time	добавляет вспышечную перезарядку невидимости ценой времени маскировки
+Teleport Droppable Items	Телепортировать сброшенные предметы
+teleport sensors and traps dropped in room to any other room in the ship	телепортирует датчики и ловушки из комнаты в любую другую
+Days Left: {0}	Осталось дней: {0}
+Star System #{0}	Звёздная система #{0}
+Total Objects: 	Всего объектов: 
+[1] = UNINSTALL UPGRADE	[1] = СНЯТЬ УЛУЧШЕНИЕ
+] = UNINSTALL UPGRADE	] = СНЯТЬ УЛУЧШЕНИЕ
+[CTRL + R] = RENAME DRONE	[CTRL + R] = ПЕРЕИМЕНОВАТЬ ДРОНА
+[!CTRL] = EXIT SWAP MODE	[!CTRL] = ВЫЙТИ ИЗ ОБМЕНА
+PRESS [<color=	НАЖМИТЕ [<color=
+>ENTER</color>] TO BOARD DERELICT	>ENTER</color>] ДЛЯ ВЫСАДКИ НА ЗАБРОШЕННЫЙ КОРАБЛЬ
+[CTRL + Left/Right] = SWAP DRONES	[CTRL + Влево/Вправо] = ПОМЕНЯТЬ ДРОНОВ
+Station Class: 	Класс станции: 
+\r\nInfestation Types: 	\r\nТипы заражений: 
+\r\nHull Integrity: {0}	\r\nЦелостность корпуса: {0}
+\r\nScrap Capacity: {0}	\r\nВместимость металлолома: {0}
+Drone Rename	Переименование дрона
+Enter new name...	Введите новое имя...
+No Active Drones in Boarding Fleet	Нет активных дронов в высадочном флоте
+At least 1 non-disabled drone required in the "Boarding Drones" section to board. Use modifications menu to repair disabled drones or use active reserve drones.	В разделе «Boarding Drones» нужен хотя бы 1 не отключённый дрон. Отремонтируйте в модификациях или возьмите резерв.
+Deploy With Disabled Drone?	Высаживаться с отключённым дроном?
+Are you sure you want to board the ship with a disabled drone? (use Modifications menu to repair drones)	Точно высаживаться с отключённым дроном? (ремонт — в модификациях)
+Are You Sure?	Вы уверены?
+You are leaving a drone behind.\r\n\r\nWas this intentional?\r\n\r\nThis warning won't show again.	Вы оставляете дрона.\r\n\r\nЭто намеренно?\r\n\r\nПредупреждение больше не покажется.
+You are leaving some critical drone upgrades behind.\r\n\r\nWould you like to continue without them?\r\n\r\n(This warning won't show again)	Вы оставляете важные улучшения дронов.\r\n\r\nПродолжить без них?\r\n\r\n(Предупреждение больше не покажется)
+] = QUICK SWAP	] = БЫСТРЫЙ ОБМЕН
+[ENTER] = BOARD SHIP	[ENTER] = ВЫСАДИТЬСЯ
+>PRESS [</color><color=#	>НАЖМИТЕ [</color><color=#
+>] TO BOARD DERELICT</color>	>] ДЛЯ ВЫСАДКИ НА ЗАБРОШЕННЫЙ КОРАБЛЬ</color>
+Galaxy Note	Заметка о галактике
+Outpost - Requires Transporter	Аванпост — нужен транспортер
+{0} clearance required	Требуется допуск {0}
+'{0}' airlock no longer responding	Шлюз '{0}' больше не отвечает
+'unknown' airlock no longer responding	Шлюз 'unknown' больше не отвечает
+Airlock '{0}': seal will fail in 30 seconds.	Шлюз '{0}': уплотнение откажет через 30 секунд.
+Airlock 'unknown': seal will fail in 30 seconds.	Шлюз 'unknown': уплотнение откажет через 30 секунд.
+Airlock '{0}': seal stabilized	Шлюз '{0}': уплотнение стабилизировалось
+Airlock 'unknown': seal stabilized	Шлюз 'unknown': уплотнение стабилизировалось
+Airlock '{0}': seal integrity failing.	Шлюз '{0}': целостность уплотнения падает.
+Airlock 'unknown': seal integrity failing.	Шлюз 'unknown': целостность уплотнения падает.
+Room {0} hit by asteroid	Комната {0} поражена астероидом
+due to asteroid collision	из-за столкновения с астероидом
+Asteroids failed to collide with derelict	Астероиды не столкнулись с заброшенным кораблём
+Potential asteroid collision in: {0}m {1}s	Возможное столкновение с астероидом через: {0}м {1}с
+\tBoarding ship has moved out of range of incomming asteroids	\tСтыковочный корабль вышел из зоны приближающихся астероидов
+\tRoom {0} has a {1,4:P0} chance of being hit	\tКомната {0}: шанс попадания {1,4:P0}
+Derelict no longer responding to 'close' command.	Заброшенный корабль перестал отвечать на 'close'.
+'{0}' door no longer responding	Дверь '{0}' больше не отвечает
+>\n>\n>===Top Campaigns===\n>\n>(Current in <color=#71b4ff>blue</color>)\n>\n	>\n>\n>===Лучшие кампании===\n>\n>(Текущая — <color=#71b4ff>синим</color>)\n>\n
+<color=#1aff11>===============================\n#{1}: Days Survived: {0}\n	<color=#1aff11>===============================\n#{1}: Прожито дней: {0}\n
+> Ship Name: 	> Название корабля: 
+<color=#71b4ff>===============================\n#{1}: Days Survived: {0}\n	<color=#71b4ff>===============================\n#{1}: Прожито дней: {0}\n
+<color=#71b4ff>===============================\n#Not Ranked: Days Survived: {0}\n	<color=#71b4ff>===============================\n#Без ранга: Прожито дней: {0}\n
+New Records:\n	Новые рекорды:\n
+>\n>\n>Entering hibernation mode...\n	>\n>\n>Режим гибернации...\n
+Ships Speed Boost Upgrades Used	Использовано улучшений корабля Speed Boost
+Ships Generator Upgrades Used	Использовано улучшений корабля Generator
+Ships Scanner Upgrades Used	Использовано улучшений корабля Scanner
+Ships Interface Upgrades Used	Использовано улучшений корабля Interface
+Ships Gatherer Upgrades Used	Использовано улучшений корабля Gatherer
+Ships Turret Upgrades Used	Использовано улучшений корабля Turret
+Ships Sensor Upgrades Used	Использовано улучшений корабля Sensor
+Ships Lure Upgrades Used	Использовано улучшений корабля Lure
+Ships Trap Upgrades Used	Использовано улучшений корабля Trap
+Ships Stun Upgrades Used	Использовано улучшений корабля Stun
+Ships Mine Upgrades Used	Использовано улучшений корабля Mine
+Ships Stealth Upgrades Used	Использовано улучшений корабля Stealth
+Ships Shield Upgrades Used	Использовано улучшений корабля Shield
+Ships Teleporter Upgrades Used	Использовано улучшений корабля Teleporter
+Ships Probe Upgrades Used	Использовано улучшений корабля Probe
+Ships Motion Sensor Upgrades Used	Использовано улучшений корабля Motion Sensor
+Ships Sonic Upgrades Used	Использовано улучшений корабля Sonic
+Ships Tow Upgrades Used	Использовано улучшений корабля Tow
+Ships Pry Upgrades Used	Использовано улучшений корабля Pry
+Ships Ship Surveyor Upgrades Used	Использовано улучшений корабля Ship Surveyor
+Ships Power Manager Upgrades Used	Использовано улучшений корабля Power Manager
+Ships Transporter Upgrades Used	Использовано улучшений корабля Transporter
+Ships Remote Power Upgrades Used	Использовано улучшений корабля Remote Power
+Ships Long Range Scanner Upgrades Used	Использовано улучшений корабля Long Range Scanner
+Ships Quarantine Upgrades Used	Использовано улучшений корабля Quarantine
+Ships Cannon Upgrades Used	Использовано улучшений корабля Cannon
+Ships Decontaminate Upgrades Used	Использовано улучшений корабля Decontaminate
+Ships Collector Upgrades Used	Использовано улучшений корабля Collector
+Ships Solder Upgrades Used	Использовано улучшений корабля Solder
+Ships Overload Upgrades Used	Использовано улучшений корабля Overload
+Scrap Collected	Металлолома собрано
+J-Fuel Collected	J-топлива собрано
+P-Fuel Collected	P-топлива собрано
+Dead Drones	Мёртвых дронов
+Swarms Killed	Роёв убито
+Brutes Killed	Громил убито
+Slimes Killed	Слизней убито
+Patrol Bots Killed	Патрульных ботов убито
+Derelicts Visited	Заброшенных кораблей посещено
+Outposts Visited	Аванпостов посещено
+Stations Visited	Станций посещено
+Trade Posts Visited	Торговых постов посещено
+Stargates Visited	Звёздных врат посещено
+Galaxies Visitied	Галактик посещено
+Systems Visited	Систем посещено
+>\n>\n>===System Summary===\n>\n> Days Survived: {0}\n> Previous Best Days Survived: {8}\n> Ships Visited: {4}\n> Systems Visited: {5}\n> \n>===End of Summary===\n> \n>Entering hibernation mode...\n	>\n>\n>===Сводка системы===\n>\n> Прожито дней: {0}\n> Предыдущий рекорд дней: {8}\n> Кораблей посещено: {4}\n> Систем посещено: {5}\n> \n>===Конец сводки===\n> \n>Режим гибернации...\n
+Type 'help' to open salvage operations manual	Введите 'help' — руководство по спасательным операциям
+Type 'help <command>' for more detailed help	'help <команда>' — подробная справка
+Use Ctrl + arrow keys for history & cursor movement	Ctrl + стрелки — история и курсор
+Use F8 to toggle the size of the console	F8 — размер консоли
+Use Ctrl +/- to adjust console font size	Ctrl +/- — размер шрифта консоли
+Needed for closest: 	Нужно для ближайшего: 
+Soft Reset	Мягкий сброс
+Initiate Soft Reset to avoid game over?	Мягкий сброс вместо конца игры?
+Daily Challenge Lost	Ежедневное испытание проиграно
+You have died!  A score of 0 has been posted to the Steam leaderboards	Вы погибли! Результат 0 отправлен в таблицы лидеров Steam
+Weekly Challenge Lost	Еженедельное испытание проиграно
+Saved screenshot: 	Скриншот сохранён: 
+Safe mode: {0}	Безопасный режим: {0}
+Commandeering canceled	Захват отменён
+Scrap - collected / on mother ship: 	Металлолом — собрано / на материнском корабле: 
+Propulsion Fuel - collected / on mother ship: 	Топливо двигателя — собрано / на материнском корабле: 
+Jump Fuel - collected / on mother ship: 	Топливо прыжка — собрано / на материнском корабле: 
+You lived for {0} days.	Вы прожили {0} дн.
+All Drones Destroyed.  Hit ESC to restart...	Все дроны разрушены. ESC для перезапуска...
+Hitting the Single-Quote key hides the overlays in this view to make the rooms easier to see.\r\n\r\nPressing the Single-Quote again (after closing this message) will bring the icons back.	Клавиша апострофа прячет оверлеи в этом виде — комнаты виднее.\r\n\r\nПовторное нажатие (после закрытия) вернёт значки.
+Initiate soft reset?	Мягкий сброс?
+If you return to the main menu, progress before this ship will be saved, but you will no longer be able to return to this ship at a later point.\r\n\r\nAre you sure you want to leave and go to the main menu?	Если вернуться в главное меню, прогресс перед этим кораблём сохранится, но вернуться к этому кораблю позже будет нельзя.\r\n\r\nВыйти в главное меню?
+Daily Challenge Warning	Предупреждение: ежедневное испытание
+Because you have started the Daily Challenge, if you return to the main menu then a score of 0 will be submitted for today.\r\n\r\nAre you sure you want to leave and go to the main menu?	Вы начали ежедневное испытание. Если вернуться в главное меню, за сегодня будет отправлен результат 0.\r\n\r\nВыйти в главное меню?
+If you exit the game, progress before this ship will be saved, but you will not be able to revisit this ship at a later point.\r\n\r\nAre you sure you want to exit?	Если выйти из игры, прогресс перед этим кораблём сохранится, но вернуться к нему позже будет нельзя.\r\n\r\nВыйти точно?
+Daily Challenge Score	Результат ежедневного испытания
+Final score calculated as follows:\n\n - Scrap: \t\t\t{3, 5} ( {1, 3} * {2, 2} )\n - P-Fuel: \t\t\t{6, 5} ( {4, 3} * {5, 2} )\n - J-Fuel: \t\t\t{9, 5} ( {7, 3} * {8, 2} )\n - Drone HP: \t\t{12, 5} ( {10, 3} * {11, 2} )\n - Drones: \t\t\t{15, 5} ( {13, 3} * {14, 2} )\n - Drone Upgrades: \t{18, 5} ( {16, 3} * {17, 2} )\n - Ship Upgrades: \t{21, 5} ( {19, 3} * {20, 2} )\n\n - Total: \t\t\t{0, 5}	Итоговый счёт:\n\n - Металлолом: \t\t\t{3, 5} ( {1, 3} * {2, 2} )\n - P-топливо: \t\t\t{6, 5} ( {4, 3} * {5, 2} )\n - J-топливо: \t\t\t{9, 5} ( {7, 3} * {8, 2} )\n - HP дронов: \t\t{12, 5} ( {10, 3} * {11, 2} )\n - Дроны: \t\t\t{15, 5} ( {13, 3} * {14, 2} )\n - Улучшения дронов:\t{18, 5} ( {16, 3} * {17, 2} )\n - Улучшения корабля:\t{21, 5} ( {19, 3} * {20, 2} )\n\n - Всего: \t\t\t{0, 5}
+Daily Challenge is Incomplete	Ежедневное испытание не завершено
+The mission was not started - no score to submit!	Миссия не начата — отправлять нечего!
+Error with Daily Challenge	Ошибка ежедневного испытания
+Because the leaderboard could not be found, your score cannot be submitted!	Таблица лидеров не найдена, результат не отправить!
+Your current ship has {0} slots	На текущем корабле слотов: {0}
+========== This Derelict ==========	========== Этот заброшенный корабль ==========
+Mission Time: 	Время миссии: 
+Open door leaving docking ship to start mission	Откройте дверь из стыковочного корабля для старта миссии
+Upgrade Damaged:	Улучшение повреждено:
+Long Range Scanner is deteriorating.	Дальний сканер разрушается.
+Upgrade nonfunctional:	Улучшение не работает:
+Long Range Scanner has ceased to function.	Дальний сканер перестал работать.
+Prop Fuel (reserve): 	Топливо двигателя (резерв): 
+Jump Fuel: 	Топливо прыжка: 
+<-- Buy With Scrap	<-- Купить на металлолом
+Trade For Scrap -->	Продать за металлолом -->
+Upgrades Store	Магазин улучшений
+Items for Purchase	Товары для покупки
+[Begin Communication]\n\n	[Начало связи]\n\n
+\n\n[End Communication]	\n\n[Конец связи]
+ERROR trying to read in a log file: {0}\r\nException: {1}	ОШИБКА чтения файла лога: {0}\r\nИсключение: {1}
+Was not able to loag log from resources (got a null error): {0}	Не удалось загрузить лог из ресурсов (null): {0}
+ERROR trying to read in a Resource log file: {0}\r\nException: {1}	ОШИБКА чтения ресурсного лога: {0}\r\nИсключение: {1}
+ERROR trying to write baked log file: {0}\r\nException: {1}	ОШИБКА записи запечённого лога: {0}\r\nИсключение: {1}
+Attempting to display log: {0}	Показываем лог: {0}
+Could not find story entry {0}; error: {1}	Не найдена сюжетная запись {0}; ошибка: {1}
+[No uncorrupted communications found]	[Неповреждённых сообщений не найдено]
+{0} found in room {1}. Updating Schematic.	{0} найдено в комнате {1}. Схема обновлена.
+>[SCANNING]...{6}\n> Infestation types detected: {7}\n> Hull integrity: {8}, Age: {9}\n> Name: {0}\n> Class: {1}\n> Directive: {2}\n> Crew: {3} Hold: {4} (Rigel System: Sector {5})\n\n\n	>[СКАНИРОВАНИЕ]...{6}\n> Типы заражений: {7}\n> Целостность корпуса: {8}, Возраст: {9}\n> Название: {0}\n> Класс: {1}\n> Директива: {2}\n> Экипаж: {3} Груз: {4} (Система Ригель: Сектор {5})\n\n\n
+\n======== Initial Vessel Report ========\n	\n======== Первичный отчёт о судне ========\n
+> [SCANNING]...{4}\n> Infestation types detected: {5}\n> Hull integrity: {6}, Age: {7}\n> Name: [{0}:this.this.this]\n> Class: {8},  Directive: {1}\n> Crew: {2},  Hold: {3}\n\n	> [СКАНИРОВАНИЕ]...{4}\n> Типы заражений: {5}\n> Целостность корпуса: {6}, Возраст: {7}\n> Название: [{0}:this.this.this]\n> Класс: {8},  Директива: {1}\n> Экипаж: {2},  Груз: {3}\n\n
+{0} communications found in archive, {1} corrupted\n\n	Сообщений в архиве: {0}, повреждено: {1}\n\n
+Space station	Космическая станция
+Fuel Depot	Топливный склад
+Industrial Outpost	Промышленный аванпост
+Mining Outpost	Добывающий аванпост
+Military Outpost	Военный аванпост
+Medical Outpost	Медицинский аванпост
+Research Outpost	Исследовательский аванпост
+Sector patrol	Патруль сектора
+On standby	В резерве
+Tactical exercises	Тактические учения
+Command ship	Командный корабль
+Multiple magazines	Несколько погребов
+Landing craft	Десантный корабль
+Commerce center	Торговый центр
+Equipment storage depot	Склад оборудования
+Pleasure port	Развлекательный порт
+Satellite control center	Центр управления спутниками
+Communication relay	Релейная станция связи
+Commercial databanks	Коммерческие банки данных
+Transfer cargo	Перевозка груза
+Collection facility	Сборочный пункт
+Commercial distribution	Коммерческое распределение
+Refueling station	Заправочная станция
+Class 3 chemical compounds	Химические соединения класса 3
+Radiating equipment	Излучающее оборудование
+Refining materials	Переработка материалов
+Repairs and maintenance	Ремонт и обслуживание
+Potentially illicit	Потенциально незаконный
+Heavy metals	Тяжёлые металлы
+Random junk	Случайный хлам
+Personnel transport	Перевозка персонала
+Research vessel	Исследовательское судно
+Data transfer	Передача данных
+Corporate espionage	Корпоративный шпионаж
+Private databanks	Частные банки данных
+Research equipment	Исследовательское оборудование
+Luxury vessel	Роскошное судно
+Passenger transport	Пассажирские перевозки
+Personal yacht	Личная яхта
+Bounty hunter	Охотник за головами
+Personal effects	Личные вещи
+Various supplies	Различные припасы
+Heavy cargo transport	Перевозка тяжёлых грузов
+Commercial shipments	Коммерческие отправления
+Shipyard delivery	Доставка на верфь
+General transport	Общие перевозки
+Equipment transfer	Передача оборудования
+Finished goods	Готовая продукция
+Commercial goods	Коммерческие товары
+Raw materials	Сырьё
+Hospital ship	Госпитальное судно
+Patient transfer	Перевозка пациентов
+Relief vessel	Спасательное судно
+Fleet support	Поддержка флота
+Medical supplies	Медицинские припасы
+Surgical robotic equipment	Хирургическая робототехника
+Surgical supplies	Хирургические припасы
+Prisoner transport	Перевозка заключённых
+Civic enforcement	Гражданское принуждение
+Diplomatic vessel	Дипломатическое судно
+Heavy manufacturing	Тяжёлое производство
+Heavy metal smelting	Плавка тяжёлых металлов
+Large-scale manufacturing	Крупномасштабное производство
+Raw materials production	Производство сырья
+Robotics center	Робототехнический центр
+Robotic equipment	Роботизированное оборудование
+Outbound shipment	Исходящее отправление
+Heavy machinery	Тяжёлое машиностроение
+Asteroid retrieval and breakdown	Извлечение и разбор астероидов
+Core sampling and excavation	Отбор керна и раскопки
+Subsurface tunnel outlet	Выход подземного туннеля
+Heavy metal extraction	Добыча тяжёлых металлов
+Heavy equipment storage	Хранение тяжёлого оборудования
+Excavating equipment	Экскаваторное оборудование
+Patrol way-station	Патрульная станция
+Recruitment center	Рекрутинговый центр
+Fleet logistics control	Управление логистикой флота
+Munitions storage	Хранение боеприпасов
+Weapons depot	Склад оружия
+Communications equipment	Оборудование связи
+Private hospital	Частный госпиталь
+Patient transfer station	Станция перевозки пациентов
+Disease control center	Центр контроля заболеваний
+Stellar monitoring	Звёздный мониторинг
+Deep space sensor relay	Дальний сенсорный ретранслятор
+Anomalous event detection	Обнаружение аномалий
+Quantum routing refinement	Тонкая настройка квантовой маршрутизации
+Unstable compounds	Нестабильные соединения
+Prisoner Transport	Перевозка заключённых
+Military Patrol	Военный патруль
+Royal Transport	Королевский транспорт
+Transporting Goods	Перевозка товаров
+Bounty Hunting	Охота за головами
+Pirate Vessel	Пиратское судно
+{0} government employees	{0} госслужащих
+{0} units of various supplies	{0} единиц различных припасов
+Name: [{0}_header:this.this.this]\nClass: [{0}_header.type:this.this.this]\nDirective: {1}\nCrew: {2} Hold: {3}\n	Название: [{0}_header:this.this.this]\nКласс: [{0}_header.type:this.this.this]\nДиректива: {1}\nЭкипаж: {2} Груз: {3}\n
+Name: [{0}:this.this.this]\nClass: [{0}.type:this.this.this]\nDirective: {1}\nCrew: {2} Hold: {3}\n	Название: [{0}:this.this.this]\nКласс: [{0}.type:this.this.this]\nДиректива: {1}\nЭкипаж: {2} Груз: {3}\n
+From: I'm a Scientist\nTo: You\n	От: Я учёный\nКому: ты\n
+\n\nMost Recent Intact Log:\nLog {0}\n	\n\nПоследняя целая запись:\nЗапись {0}\n
+>\n> Accessing log	>\n> Доступ к записи
+Audio Options	Аудио
+[M]aster Volume\t\t	[M] Основная громкость\t\t
+Master volume adjusts all other volume levels	Основная громкость меняет все остальные уровни
+[A]lerts\t\t	[A] Оповещения\t\t
+Volume for general, system, and enemy alerts	Громкость общих, системных и вражеских оповещений
+[I]nterface\t\t	[I] Интерфейс\t\t
+Volume for detecting and picking up objects	Громкость обнаружения и подбора объектов
+R[e]mote\t\t	[R] Удалённо\t\t
+Volume for various remote (Drone View) sounds	Громкость различных звуков вида дрона (Drone View)
+[S]chematic\t\t	[S] Схема\t\t
+Volume for various Schematic View sounds	Громкость различных звуков схемы (Schematic View)
+Ambien[c]e\t\t	[C] Фон\t\t
+Volume for ambient sounds	Громкость фоновых звуков
+Sig[n]al\t\t	[N] Сигнал\t\t
+Volume for drone call signals	Громкость позывных дронов
+Challenge Launcher	Запуск испытаний
+Open [L]eaderboards	Открыть таблицы [L]идеров
+Weekly Challenge Goal	Цель еженедельного испытания
+Complete the weekly challenge by reaching the galaxy's stargate	Завершите еженедельное испытание, достигнув звёздных врат галактики
+Searching for Weekly Score...	Поиск еженедельного результата...
+Weekly Score: Unknown	Еженедельный результат: неизвестно
+Continue [W]eekly Challenge	Продолжить еженедельное [W] испытание
+Start [W]eekly Challenge	Начать еженедельное [W] испытание
+Weekly Done! Score: {0}	Еженедельное готово! Результат: {0}
+Searching for Daily Score...	Поиск ежедневного результата...
+Daily Score: Unknown	Ежедневный результат: неизвестно
+Start [D]aily Challenge	Начать ежедневное [D] испытание
+Daily Done! Score: {0}	Ежедневное готово! Результат: {0}
+Difficulty Options	Настройки сложности
+[R]adiation\t\t	[R] Радиация\t\t
+Disabled = radiation will not randomly happen - it can still come in from other events!	Выключено = радиация случайно не появится, но может прийти событиями!
+[V]ents\t\t	[V] Вентиляция\t\t
+Disabled = vents will still be in the game, but enemies no longer use them	Выключено = вентиляция есть, но враги её не используют
+Disabled = no damage, slowest, generator rooms safe\nEasy = half damage, slower, generator rooms safe	Выключено = без урона, медленнее, комнаты с генератором безопасны\nЛегко = пол-урона, медленнее, генераторные комнаты безопасны
+[D]rones in Small Rooms\t	[D] Дроны в тесных комнатах\t
+Disabled = drones won't be placed in very narrow/small rooms	Выключено = дронов не ставят в очень тесные комнаты
+[F]irst Room Blocking\t	[F] Блокировка первой комнаты\t
+Disabled = less likely passage through first room will be blocked by environment objects	Выключено = проход через первую комнату реже блокируется окружением
+[O]ther Room Blocking\t	[O] Блокировка прочих комнат\t
+Disabled = less likely passage through other rooms will be blocked by environment objects	Выключено = проход через прочие комнаты реже блокируется окружением
+Silence Drone [W]arning\t\t	[W] Предупреждение о дроне — отключить\t\t
+Disabled = warning shown each time boarding a ship with a 0 hp drone in your fleet	Выключено = предупреждение каждый раз при высадке с дроном на 0 HP во флоте
+[E]asy Starting Galaxy\t\t	[E] Лёгкая стартовая галактика\t\t
+Enabled = starting galaxies will be easier (change applies after a [R]eset or a [C]lear)	Включено = стартовые галактики легче (после [R]eset или [C]lear)
+[A]irlock Confirmation\t\t	[A] Подтверждение шлюза\t\t
+Enabled = airlock will require confirmation everytime you attempt to open	Включено = каждое открытие шлюза требует подтверждения
+Scra[p]\t\t	[P] Металлолом\t\t
+Easy = more scrap than normal, Hard = less scrap than normal	Легко = больше металлолома, Сложно = меньше
+Breaking [U]pgrades Damage\t\t	[U] Урон ломающихся улучшений\t\t
+Easy = upgrades get damaged slower, Hard = damaged faster	Легко = улучшения ломаются медленнее, Сложно = быстрее
+E[n]emy Types Reset\t\t	[N] Сброс типов врагов\t\t
+Don't Reset	Не сбрасывать
+If set to 'reset', harder enemy types will not be on earlier ships whenever you Reset the game (easier)	«Сброс» = сложные типы врагов не появятся на ранних кораблях после сброса игры (легче)
+Enemy Red Reti[c]les\t\t	[C] Красные прицелы врагов\t\t
+Don't Show	Не показывать
+Highlight nearby enemies with red reticles (default).  Turn off to increase the difficulty.	Подсветка близких врагов красными прицелами (по умолчанию). Выкл = сложнее.
+Allow Sof[t] Reset\t\t	[T] Разрешить мягкий сброс\t\t
+Basically removes perma-death. If you die, option to restore before mission, but ship marked explored. Not recommended.	Почти убирает пермасмерть. После гибели можно восстановиться до миссии, корабль помечен исследованным. Не рекомендуется.
+Abnor[m]al Exit Revisit\t	[M] Повтор после сбоя\t
+Allows missions to be replayed if an abnormal event occured, and wasn't completed. Not recommended unless you experience crashes regularly in-mission.	Повтор миссий после сбоя при незавершённой миссии. Не рекомендуется, если нет регулярных крашей в миссиях.
+Graphics Options	Графика
+[V]Sync\t\t	[V] Sync\t\t
+Don't Sync	Без синхронизации
+Every Frame	Каждый кадр
+Every Other Frame	Каждый второй кадр
+Reduce frame syncing at risk of tearing (Sync = slower CPU, greater stability)	Меньше синхронизации ценой разрывов кадра (Sync = медленнее CPU, стабильнее)
+[S]tale Data\t\t	[S] Устаревшие данные\t\t
+When disabled, only data directly in-front of the drone will be visible (reduced CPU/GPU)	Выключено — видно только прямо перед дроном (меньше CPU/GPU)
+[D]istortion\t\t	[D] Искажение\t\t
+Use to disable the screen waviness of drone view	Отключает волнистость экрана вида дрона
+[N]oise\t\t	[N] Шум\t\t
+Use to reduce/disable the visual monitor noise on the screen	Уменьшает/отключает шум монитора на экране
+Co[l]or Blind Mode\t\t	[L] Цветовая слепота\t\t
+Toggles some colors to more color-blind friendly colors	Заменяет часть цветов на удобные для дальтоников
+[H]UD Static\t\t	[H] Статика HUD\t\t
+Use to disable the static that affects only the HUD elements in DV (reduced GPU/CPU)	Отключает статику только на HUD в виде дрона (меньше GPU/CPU)
+Static [I]ndicator\t\t	[I] Индикатор статики\t\t
+Use to disable the visual static indicator that affects the entire DV (reduced GPU/CPU)	Отключает индикатор статики на всём виде дрона (меньше GPU/CPU)
+[F]ar View\t\t	[F] Дальний вид\t\t
+Setting to 'Simple' or 'None' will cause rooms to "pop" into view (reduced CPU)	'Простой' или 'Нет' — комнаты появятся скачком (меньше CPU)
+[Q]uality\t\t	[Q] Качество\t\t
+Quality of the Drone View look.  (High looks better, heavier GPU)	Качество вида дрона. (Высокое лучше, тяжелее GPU)
+[C]lutter\t\t	[C] Хлам\t\t
+Adjusts amount of clutter in rooms.  (Normal looks better, heavier CPU)	Количество хлама в комнатах. (Обычный лучше, тяжелее CPU)
+[A]nimate Ship Travel\t\t	[A] Анимация перелётов\t\t
+Disabled = don't show player ship traveling between points on map	Выключено = корабль не летит между точками карты
+[R]efresh After Steam Overlay\t	[R] Обновление после Steam Overlay\t
+Enabled = refresh after Steam overlay closed in FS (cleans artifacts left behind in FS, will cause screen flash)	Включено = обновление после оверлея Steam в полном экране (чистит артефакты, будет вспышка)
+[U]I Scaling Mode	[U] Масштаб UI
+Make UI elements bigger or smaller	Масштаб элементов интерфейса
+C[o]nsole Font Size\t\t	[O] Размер шрифта консоли\t\t
+Adjusts the font-size of the in-game console	Размер шрифта игровой консоли
+Auto-Hide [M]ouse Pointer\t\t	[M] Автоскрытие курсора\t\t
+Disabled = mouse always shows.  Enabled = mouse hides when not being used.	Выключено = курсор всегда виден. Включено = скрывается без использования.
+EARLY ACCESS DATA LOSS WARNING!	ВНИМАНИЕ: ВОЗМОЖНА ПОТЕРЯ ДАННЫХ РАННЕГО ДОСТУПА!
+*** WARNING ***  *** WARNING ***  *** WARNING ***\n\nThis version is *incompatible* with runs started on older versions and your data must be cleared before continuing.\n\nIf you continue past this message, all of your run data will be lost.  However, we will attempt to keep your current stats, settings, etc.\n\nIf you wish to keep your current run, close the game *now* and revert to the previous version.\n\nIf you do, don't forget to come back to this version when you are ready to try the new objectives, additional changes, and bug fixes!	*** ВНИМАНИЕ ***  *** ВНИМАНИЕ ***  *** ВНИМАНИЕ ***\n\nЭта версия *несовместима* с забегами на старых версиях, и перед продолжением данные нужно очистить.\n\nЕсли продолжить, все данные текущего забега будут потеряны. Однако мы постараемся сохранить статистику, настройки и т.п.\n\nЕсли хотите сохранить текущий забег, закройте игру *сейчас* и вернитесь к предыдущей версии.\n\nИ не забудьте вернуться к этой версии по готовности к новым целям, изменениям и исправлениям!
+Duskers Boot Utility	Спасательный терминал
+Unsupported Aspect Ration Provided (using 16:9): {0}	Неподдерживаемое соотношение сторон (используется 16:9): {0}
+[P]lay Game	[P] Играть
+[D]rone Operator Training	[D] Обучение оператора дронов
+[H]elp Manual	[H] Руководство
+[W]ishlist Duskers 2.0	[W] Duskers 2.0 — в желаемое
+ <Color=#ffff00>[New]</color>	 <Color=#ffff00>[Новое]</color>
+[F]orums (Steam)	[F] Форумы (Steam)
+[M]isfits Attic	[M] Misfits Attic
+S[u]bmit Scavenger Hunt Feedback	[U] Отправить отзыв Scavenger Hunt
+[R]eset Universe	[R] Сбросить вселенную
+[A]rchive Data	[A] Архив данных
+Early Access - Data Possibly Incompatible!	Ранний доступ: данные могут быть несовместимы!
+Thanks for getting the latest version!  There are a lot of exciting updates, but...\r\n\r\nThis version changes some of the way the data is processed.  We recommend that you 'Reset' your run in the pause menu. If you are in the middle of a run that you want to continue, we suggest backing up the data before continuing!\r\n\r\n Would you like to visit the forum with more information on how to backup your data?	Спасибо за обновление! Много интересного, но...\r\n\r\nЭта версия меняет обработку некоторых данных. Рекомендуем сбросить забег в меню паузы (Reset). Если вы посреди забега, который хотите продолжить, сначала сделайте резервную копию данных!\r\n\r\n Открыть форум с инструкцией по резервному копированию?
+Forum Opened	Форум открыт
+The forum has been opened in your default browser.\r\n\r\nYou can also visit it directly by going to:\r\nhttp://steamcommunity.com/app/254320/discussions/	Форум открыт в браузере по умолчанию.\r\n\r\nИли перейдите напрямую:\r\nhttp://steamcommunity.com/app/254320/discussions/
+Website Opened	Сайт открыт
+The website has been opened in your default browser.\r\n\r\nYou can also visit it directly by going to:\r\nhttps://store.steampowered.com/app/2211630/Duskers_20/	Сайт открыт в браузере по умолчанию.\r\n\r\nИли перейдите напрямую:\r\nhttps://store.steampowered.com/app/2211630/Duskers_20/
+The website has been opened in your default browser.\r\n\r\nYou can also visit it directly by going to:\r\nhttp://misfitsattic.com	Сайт открыт в браузере по умолчанию.\r\n\r\nИли перейдите напрямую:\r\nhttp://misfitsattic.com
+Really reset universe?\n\nYou will retain unlocks etc, but universe & logs will be reset	Сбросить вселенную?\n\nРазблокировки и прочее сохранятся, но вселенная и логи будут сброшены
+Reset Universe	Сбросить вселенную
+Training Required?	Нужно обучение?
+We strongly recommend that you take the Drone Operator Training if this is your first time piloting.\r\n\r\nWould you like to launch the training simulation?	При первом пилотировании настоятельно рекомендуем пройти обучение оператора дронов.\r\n\r\nЗапустить обучающую симуляцию?
+Generating Galaxy	Генерация галактики
+=[ may take several seconds ]=	=[ может занять несколько секунд ]=
+Couldn't delete the \\Logs\\ folder!\r\nException: {0}	Не удалось удалить папку \\Logs\\!\r\nИсключение: {0}
+Input Selection:	Ввод выбора:
+Cheat Menu	Чит-меню
+Adjusts all volume levels (use [A]udio to adjust individual audio channels)	Регулирует все уровни громкости (отдельные каналы — в [A]Аудио)
+Set individual audio channels...	Настроить отдельные аудиоканалы...
+[H]ints and Help\t	[H] Подсказки и справка\t
+Disable hints and help messages (will not disable access to the Help Manual)	Отключает подсказки (Руководство останется доступно)
+[R]un in Background\t	[R] Игра в фоне\t
+Enable to keep the game running in the background	Включено — игра работает в фоне
+[T]oggle View w/SHIFT\t	[T] Переключение вида SHIFT\t
+Enable SHIFT button (in addition to SPACE) as a toggle between Drone and Schematic views	SHIFT (дополнительно к SPACE) переключает Drone/Schematic виды
+Show D[e]bug Messages\t	[E] Показывать отладочные сообщения\t
+Help the programmers by being notified when particularly difficult to resolve bugs happen	Уведомления о редких багах помогут программистам
+Change game's theme (eg: Halloween)...	Сменить тему игры (например: Halloween)...
+Tweak the graphic options for a better playing experience...	Настроить графику для лучшей игры...
+Adjusts various difficulty settings...	Различные настройки сложности...
+[C]lear User Data	[C] Очистить данные пользователя
+Go to Options from the Main Menu to clear the user data	Очистка данных — из главного меню в Настройках
+Delete all saved data	Удалить все сохранённые данные
+Are you sure?\r\n\r\nClearing user data will remove all saved settings, story progress, unlocked upgrades, reset introductory hints, etc.\r\n\r\nThis is only recommended for a brand new player.	Вы уверены?\r\n\r\nОчистка удалит настройки, сюжетный прогресс, разблокированные улучшения, сбросит подсказки и т.д.\r\n\r\nРекомендуется только новым игрокам.
+\r\n\r\nGlobalSettings.Constants.GameConstants.CLEAR_AS_NEW_INSTALL will be overriden	\r\n\r\nGlobalSettings.Constants.GameConstants.CLEAR_AS_NEW_INSTALL будет переопределён
+Clear User Data	Очистить данные пользователя
+Your best plays will be reset to 0.\r\n\r\nNote: this will NOT affect your current game!\r\n\r\nAre you sure you want to do this?	Ваши лучшие результаты сбросятся в 0.\r\n\r\nВНИМАНИЕ: текущая игра НЕ пострадает!\r\n\r\nУверены?
+Open the DUSKERS Help Manual...	Открыть руководство DUSKERS...
+So[f]t Reset	[F] Мягкий сброс
+[M]ain Menu	[M] Главное меню
+[E]xit (saves)	[E] Выход (с сохранением)
+SAM OBJECTIVE: First show will be after {0} missions	ЦЕЛЬ SAM: первое шоу после {0} миссий
+hey you	эй, ты
+SAM OBJECTIVE: Next entry show will be after {0} missions	ЦЕЛЬ SAM: следующая запись после {0} миссий
+No Sam Objective found based on the last entry of {0}.  Is it possible the code is still trying to hand out objectives even though all have been shown?  Could also be possible more are added, but the code was not updated to include those...	Цель SAM не найдена по последней записи {0}. Код всё ещё раздаёт цели, хотя все показаны? Или добавят новые без обновления кода...
+Could not locate a preset named '{0}'	Не найден пресет '{0}'
+Preset '	Пресет '
+' set	' установлен
+Boot sequence initiated...	Идёт загрузка...
+Loading BIOS: Salvage Vessel [Cargo Class] Version 5.1\r\n\r\nCheckSum: OK\r\nPC1-222 Single Channel Uplink\r\nPC1-243 Single Channel Uplink\r\nInitializing Quant-End Rounting[.]\r\n     -> Done.\r\nProgram received signal SIGSEGV:\r\nSegmentation fault - invalid memory reference.\r\n\r\nBacktrace for this error:\r\n0 0x7FC5A0B1C117 1 0x7FC5ADB1C6F4 2 0x7FC5AD46C0AF 3\r\n0x44E704 in ffthdu at fitscore.c:6893 4 0x405101 in MAIN__\r\nat Codigo.f90:? Segmentation fault [core dumped]	Загрузка BIOS: Спасательное судно [Грузовой класс] Версия 5.1\r\n\r\nКонтрольная сумма: OK\r\nPC1-222 Одноканальный канал связи\r\nPC1-243 Одноканальный канал связи\r\nИнициализация Quant-End Routing[.]\r\n     -> Готово.\r\nПрограмма получила сигнал SIGSEGV:\r\nНарушение сегментации — неверная ссылка на память.\r\n\r\nТрассировка ошибки:\r\n0 0x7FC5A0B1C117 1 0x7FC5ADB1C6F4 2 0x7FC5AD46C0AF 3\r\n0x44E704 в ffthdu на fitscore.c:6893 4 0x405101 в MAIN__\r\nна Codigo.f90:? Сегментация [дамп памяти]
+Boot sequence initiated..._	Идёт загрузка..._
+Creator Guy (Random idea generator, pointer of fingers)	Создатель (случайные идеи, тычет пальцами)
+Lead Programmer (Breaks game, fixes game)	Главный программист (ломает игру, чинит игру)
+Programmer (Father of drones)	Программист (отец дронов)
+Lead Artist (Draws pictures, runs shipyard)	Главный художник (рисует картинки, заведует верфью)
+Artist (Views the world like a drone)	Художница (видит мир глазами дрона)
+Effects (Made it (intentionally) glitchy)	Эффекты (сделал глитчи (намеренно))
+Audio (Bleeps and boops)	Аудио (писк и бип)
+Audio (Blips and blops)	Аудио (блип и блюп)
+Audio (Bumps in the night)	Аудио (стуки в ночи)
+Story (Speaker for the dead)	Сюжет (голос мёртвых)
+Pixels and Support	Пиксели и поддержка
+Concept Art	Концепт-арт
+Mac & Linux help	Помощь с Mac и Linux
+Concept Animation	Концепт-анимация
+Help and Testing	Помощь и тестирование
+Additional Help...\n\n\n	Дополнительная помощь...\n\n\n
+Accessing records...	Доступ к записям...
+IndieFund Investors that made Duskers possible...\n\n\n<color=#f0ff00>Jonathan Blow\t\tColin Northway</color>\n\n<color=#f0ff00>John Bizzarro\t\tSarah Northway</color>\n\n<color=#f0ff00>Ron Carmel\t\t   Tommy Refenes</color>\n\n<color=#f0ff00>Kyle Gabler\t\t  Jeff Rosen</color>\n\n<color=#f0ff00>Zach Gage\t\t    Kellee Santiago</color>\n\n<color=#f0ff00>John Graham\t\t  Nathan Vella</color>\n\n<color=#f0ff00>Cliff Harris\t\t Matthew Wegner</color>\n\n<color=#f0ff00>Aaron Isaksen</color>\n\n\n\n\n\n\n<color=#3f9eef>Use <Enter> or Arrow keys to move between pages</color> \n\n<color=#3f9eef>Press <ESC> to close</color> 	Инвесторы IndieFund, сделавшие Duskers возможным...\n\n\n<color=#f0ff00>Jonathan Blow\t\tColin Northway</color>\n\n<color=#f0ff00>John Bizzarro\t\tSarah Northway</color>\n\n<color=#f0ff00>Ron Carmel\t\t   Tommy Refenes</color>\n\n<color=#f0ff00>Kyle Gabler\t\t  Jeff Rosen</color>\n\n<color=#f0ff00>Zach Gage\t\t    Kellee Santiago</color>\n\n<color=#f0ff00>John Graham\t\t  Nathan Vella</color>\n\n<color=#f0ff00>Cliff Harris\t\t Matthew Wegner</color>\n\n<color=#f0ff00>Aaron Isaksen</color>\n\n\n\n\n\n\n<color=#3f9eef>Enter или стрелки — листать страницы</color> \n\n<color=#3f9eef>ESC — закрыть</color> 
+Special Thanks...\n\n\n<color=#f0ff00>Double Fine</color>\n\n<color=#f0ff00>Intel</color>\n\n<color=#f0ff00>Duskers Council</color>\n\n<color=#f0ff00>Alex Austin</color>\n\n<color=#f0ff00>Ian Stocker</color>\n\n<color=#f0ff00>Family & Friends</color>\n\n<color=#f0ff00>Community & Fans</color>\n\n\n\n\n\n\n<color=#3f9eef>Use <Enter> or Arrow keys to move between pages</color> \n\n<color=#3f9eef>Press <ESC> to close</color> 	Особые благодарности...\n\n\n<color=#f0ff00>Double Fine</color>\n\n<color=#f0ff00>Intel</color>\n\n<color=#f0ff00>Duskers Council</color>\n\n<color=#f0ff00>Alex Austin</color>\n\n<color=#f0ff00>Ian Stocker</color>\n\n<color=#f0ff00>Family & Friends</color>\n\n<color=#f0ff00>Community & Fans</color>\n\n\n\n\n\n\n<color=#3f9eef>Enter или стрелки — листать страницы</color> \n\n<color=#3f9eef>ESC — закрыть</color> 
+Accessing records......_	Доступ к записям......_
+Accessing records......	Доступ к записям......
+Heavy-duty cannon to puncture rooms	Тяжёлая пушка, пробивающая комнаты
+Cannot fire until mission starts	Нельзя стрелять до старта миссии
+Specified room not found: 	Указанная комната не найдена: 
+Can't fire on your own boarding ship.	Нельзя стрелять по своему стыковочному кораблю.
+due to cannon fire	из-за огня пушки
+Invalid or missing parameters.  Ex: 'canon r4'	Неверные параметры. Пример: 'canon r4'
+Cannon is empty.	Пушка пуста.
+Attempts to collect expelled objects	Пытается собирать выброшенные объекты
+Probe collected from external environment	Зонд собран из внешней среды
+Drone collected from external environment	Дрон собран из внешней среды
+Scrap collected from external environment	Металлолом собран из внешней среды
+Item collected from external environment	Предмет собран из внешней среды
+</color>\r\n>     <color=#8ed0ff>	</color>\r\n>     <color=#8ed0ff>
+Fleet Drones: 	Дроны флота: 
+Extra Drones: 	Лишние дроны: 
+> <color=#FFF000>Collector Ship Upgrade prevented the following loss:</color>\r\n>     <color=#8ed0ff>	> <color=#FFF000>Улучшение «Коллектор» предотвратило потерю:</color>\r\n>     <color=#8ed0ff>
+Decontaminate room	Деконтаминировать комнату
+Cannot decontaminate a room until after mission starts	Нельзя деконтаминировать до старта миссии
+No radiation detected in room: 	Радиации в комнате не обнаружено: 
+Decontaminate is empty.	Деконтаминация пуста.
+Invalid or missing parameters.  Ex: 'decontaminate r4'	Неверные параметры. Пример: 'decontaminate r4'
+Long Range Scanner	Дальний сканер
+Allows for further scanning of systems in the Galaxy Map	Позволяет сканировать системы дальше на карте галактики
+Overload electronics in room	Перегрузить электронику в комнате
+Cannot overload a room until after mission starts	Нельзя перегружать до старта миссии
+No working electronics found in room: 	Рабочей электроники в комнате нет: 
+Room isn't powered: 	Комната без питания: 
+Overload is empty.	Перегрузка пуста.
+Invalid or missing parameters.  Ex: 'overload r4'	Неверные параметры. Пример: 'overload r4'
+Reroute Power	Переназначение питания
+Manages a ship's power grid	Управляет энергосетью корабля
+command is not valid.  ex: reroute r2 r3 r4	Недопустимая команда. Пример: reroute r2 r3 r4
+first argument is not a valid room: 	Первый аргумент — не комната: 
+inlet powering 	вход питает 
+ possible rooms	 возможных комнат
+ powered down	 отключено
+ not controlled by 	 не управляется 
+ already powered down	 уже без питания
+can't reroute power away from room with power inlet!	Нельзя увести питание от комнаты со входом питания!
+specified room (	Указанная комната (
+) not found.	) не найдена.
+inlet in 	вход в 
+ is at maximum capacity	 на максимуме мощности
+ powered up	 запитано
+ not connected to the 	 не подключено к 
+ power grid	 энергосети
+ already powered up	 уже под питанием
+can't reroute power to room with power inlet!	Нельзя направить питание в комнату со входом питания!
+no valid arguments were provided for the target rooms.  ex: 'reroute r2 r3 r4'	Нет верных аргументов для целевых комнат. Например: 'reroute r2 r3 r4'
+specified inlet can only power 	Указанный вход может питать только 
+can't reroute power to the room with the power inlet!	Нельзя направить питание в комнату со входом питания!
+none of the rooms provided were connected to the inet room	Ни одна из комнат не связана со входной комнатой
+The power inlet in room 	Вход питания в комнате 
+ isn't powered - can't reroute	 не запитан — переназначить нельзя
+There isn't a power inlet in room 	В комнате нет входа питания: 
+Remote Power	Дистанционное питание
+can only provide power to one inlet at a time	может питать только один вход за раз
+Inlet in room {0} is broken	Вход в комнате {0} сломан
+no power inlet in room: {0}	нет входа питания в комнате: {0}
+invalid room argument specified: {0}	неверный аргумент комнаты: {0}
+power inet in room {0}{1}	вход питания в комнате {0}{1}
+Ship Surveyor	Обследователь корабля
+Surveys ships to determine their structural layout	Обследует корабли, определяя их структуру
+{0} analyzing structure layout...	{0} анализирует структуру...
+Ship Upgrade	Улучшение корабля
+Cannot tow a broken ship upgrade	Нельзя буксировать сломанное улучшение корабля
+Ship upgrade is permanently installed, cannot tow	Улучшение корабля установлено навсегда, буксировать нельзя
+Ship upgrade is firmly installed, cannot tow	Улучшение корабля плотно установлено, буксировать нельзя
+Ship Upgrade: 	Улучшение корабля: 
+Ship Upgrade: <empty>	Улучшение корабля: <пусто>
+Soder or breaks open doors and airlocks	Запаивает или вскрывает двери и шлюзы
+Cannot use the Soder upgrade until after mission starts	Нельзя использовать пайку до старта миссии
+Specified door or airlock not found: 	Указанная дверь или шлюз не найдены: 
+Unable to close door to solder it: 	Не удалось закрыть дверь для пайки: 
+Invalid or missing parameters.  Ex: 'solder r4'	Неверные параметры. Пример: 'solder r4'
+Transport Receiver	Приёмник транспортера
+Transporter receiver signal in room 	Сигнал приёмника транспортера в комнате 
+ is weak.	 слабый.
+ is strong.	 сильный.
+Lost transporter receiver signal in room 	Потерян сигнал приёмника транспортера в комнате 
+Reacquired a weak transporter receiver signal in room 	Снова слабый сигнал приёмника транспортера в комнате 
+New transporter receiver signal in room 	Новый сигнал приёмника транспортера в комнате 
+Final transporter signal acquired. No remaing signals detected.	Получен итоговый сигнал транспортера. Других сигналов нет.
+{0} transporter signals remaining...	Осталось сигналов транспортера: {0}...
+No new signals can be acquired.	Новых сигналов получить нельзя.
+Transporter is unable to be used - recharging....	Транспортер на перезарядке...
+drone {0} is being towed, and can't be transported	дрон {0} буксируется — перевезти нельзя
+drone {0} not in a room with a receiver and can't transport out	у дрона {0} нет приёмника в комнате — выехать нельзя
+drone {0} already in room {1}	дрон {0} уже в комнате {1}
+receiver not found or responding in that room {0}	приёмник в комнате {0} не найден или не отвечает
+signal in room {0}{1}	сигнал в комнате {0}{1}
+Signals remainging: {0}	Осталось сигналов: {0}
+No safe place found in room {0} to transport '{1}'.	Нет безопасного места в комнате {0} для перевозки '{1}'.
+transported drone {0} to {1}	дрона {0} перевезли в {1}
+>\n> Unknown derelict: Accessing records	>\n> Неизвестный заброшенный корабль: доступ к записям
+Couldn't connect to Daily Leaderboard - check steam account and Inet connection	Не удалось подключиться к ежедневной таблице — проверьте Steam и интернет
+Couldn't connect to Weekly Leaderboard - check steam account and Inet connection	Не удалось подключиться к еженедельной таблице — проверьте Steam и интернет
+Welcome to Drone Operator Training \n\nUse arrow keys to pilot drone 1	Добро пожаловать в обучение оператора дронов \n\nСтрелки управляют дроном 1
+Press 2 to switch to drone 2	Нажмите 2, чтобы переключиться на дрона 2
+Press SPACE to switch to a Schematic View of the ships	Нажмите SPACE для схемы кораблей
+Currently the derelict ship is unexplored, so you only see your ship's docking bay.\n\nType 'open a1' (or just 'a1') then ENTER to open Airlock One	Заброшенный корабль не исследован, виден только наш стыковочный отсек.\n\nВведите 'open a1' (или просто 'a1') и ENTER, чтобы открыть первый шлюз
+Now press SPACE to switch back to drone view.	Теперь SPACE — обратно к виду дрона.
+Pilot the drone into the derelict ship (through airlock a1)	Проведите дрона в заброшенный корабль через шлюз a1
+You found a POWER INLET. \n\nNotice how Drone 2 has a GENERATOR in it's list of Upgrades (upper left corner of screen). \n\nType 'generator'	Вы нашли ВХОД ПИТАНИЯ. \n\nУ дрона 2 в улучшениях (верхний левый угол) есть ГЕНЕРАТОР. \n\nВведите 'generator'
+Now you’ve powered an area of the derelict ship. \n\nSwitch to the Schematic View with SPACE to see what rooms are powered.	Теперь часть заброшенного корабля под питанием. \n\nSPACE — схема: видно запитанные комнаты.
+You can now operate the newly powered doors, however never open doors to unknown rooms. \n\nNotice d4 is open... \n\nType 'navigate 1 r3' to send Drone 1 to Room 3 	Теперь можно открывать запитанные двери, но не открывайте в неизведанные комнаты. \n\nДверь d4 открыта... \n\nВведите 'navigate 1 r3', чтобы отправить дрона 1 в комнату 3
+Press 1 to switch to Drone 1's view and search Room 3	Нажмите 1 — вид дрона 1, осмотрите комнату 3
+You found a FUEL ACCESS port. \n\nDrone 1 has a GATHER upgrade.\n\nType 'gather' (or 'ga' then SPACE, TAB, or ENTER to auto complete) to gather PROPULSION and JUMP fuel. 	Вы нашли ТОПЛИВНЫЙ ДОСТУП. \n\nУ дрона 1 есть улучшение GATHER.\n\nВведите 'gather' (или 'ga' + SPACE/TAB/ENTER для автодополнения) для сбора топлива PROPULSION и JUMP. 
+Let’s see if Room 4 is safe. Drone 1 has a MOTION SENSOR upgrade. \n\nSwitch to the Schematic View and type ‘motion’ then ENTER	Проверим комнату 4. У дрона 1 есть ДАТЧИК ДВИЖЕНИЯ. \n\nСхема и введите ‘motion’, затем ENTER
+The RED indicator in Room 4, means badness is in there.\n\nLet's see if we can herd them out of Room 4. \n\nFirst, Pilot Drone 1 back to Room 2	Красный индикатор в комнате 4 — там что-то плохое.\n\nВыманим их оттуда. \n\nСначала верните дрона 1 в комнату 2
+Now let's try herding the enemy from Room 4 to Room 3. \n\nFrom the Schematic View use the motion sensor again ('motion').	Теперь выманим врага из комнаты 4 в комнату 3. \n\nНа схеме снова датчик движения ('motion').
+Type 'd4' to close Door 4, then 'd5' to open Door 5. \n\nClose Door 5 when the enemy wanders into Room 3.	Введите 'd4', чтобы закрыть дверь 4, затем 'd5' — открыть дверь 5. \n\nЗакройте дверь 5, когда враг зайдёт в комнату 3.
+Now it’s safe to open Door 2 and explore Room 4	Теперь безопасно открыть дверь 2 и исследовать комнату 4
+Use the motion sensor to see if the room on the other side of Door 3 is safe.	Датчиком движения проверьте комнату за дверью 3.
+Now it’s safe to open Door 3 and explore the room on the other side	Теперь безопасно открыть дверь 3 и комнату за ней
+A destroyed drone! Drive up to it and type the command ‘swap’ to loot its upgrades. \n\nPress [ESC] to close swap window when you’re done.	Разрушенный дрон! Подъедьте и введите команду ‘swap’, чтобы забрать улучшения. \n\n[ESC] закрывает окно обмена.
+Switch back to Schematic View. \nLooks like there’s no more ship to explore. \n\nTo leave, let's try a single 'navigate' command to simultaneously send both drones 1 & 2 back to the docking bay (r1). \n\nType 'help navigate' to learn how	Назад к схеме. \nБольше осматривать нечего. \n\nУходим одной командой 'navigate': оба дрона в стыковочный отсек (r1). \n\nВведите 'help navigate', чтобы узнать как
+Last thing: You can use ‘help’ to browse commands, and ‘help <command>’ for help on a particular command. \n\nType ‘exit’ to return to your mothership and end the tutorial.	И последнее: ‘help’ — список команд, ‘help <команда>’ — справка по команде. \n\nВведите ‘exit’ для выхода к материнскому кораблю и конца обучения.
+Your generator has disconnected from the power inlet because the drone is too far away. Type '{0}' to connect to the power inlet again.	Генератор отключился от входа питания: дрон слишком далеко. Введите '{0}', чтобы подключиться снова.
+You might need power to continue, consider piloting drone 2 into Room 2 and typing '{0}'.	Возможно, нужно питание: проведите дрона 2 в комнату 2 и введите '{0}'.
+All your drones died.\r\n\r\nTraining has ended prematurely...	Все ваши дроны погибли.\r\n\r\nОбучение окончено досрочно...
+WARNING: you closed the swap window without looting the upgrade off of the destroyed drone.	ВНИМАНИЕ: окно обмена закрыто без взятия улучшения с разрушенного дрона.
+charge propulsion	заправить двигатель
+Warning: You have more <color={0}>{2}</color> than <color={1}>{3}</color> supports.\r\nSome will need to be scrapped / jettisoned to comandeer.	Внимание: у вас <color={0}>{2}</color> больше, чем поддерживает <color={1}>{3}</color>.\r\nЧасть придётся списать/выбросить для захвата.
+Upgrade Slots: 0	Слотов улучшений: 0
+Upgrade Slots: {0}	Слотов улучшений: {0}
+Upgrade Slots: {0} ({1})	Слотов улучшений: {0} ({1})
+[V]iew Logs	[V] Записи
+INPUT NOT SUPPORTED	ВВОД НЕ ПОДДЕРЖИВАЕТСЯ
+Press [ENTER] to Continue...	Нажмите [ENTER] для продолжения...
+---Under Construction---	---В разработке---
+Queue not Empty	Очередь не пуста
+There are items in the queue that haven't yet been executed.  Closing this window will clear the queue.\r\n\r\nReally close it?	В очереди есть невыполненные действия. Закрытие окна очистит очередь.\r\n\r\nЗакрыть точно?
+[ENTER] = SHOW AVAILABLE MODS	[ENTER] = ПОКАЗАТЬ МОДИФИКАЦИИ
+[ENTER] = QUEUE MOD	[ENTER] = В ОЧЕРЕДЬ
+[ENTER] = REMOVE MOD	[ENTER] = УБРАТЬ ИЗ ОЧЕРЕДИ
+[ENTER] = Select Category	[ENTER] = Выбрать категорию
+trade drone upgrades	торговля улучшениями дронов
+trade ship upgrades	торговля улучшениями корабля
+trade fuel	торговля топливом
+Drone Upgrade: 	Улучшение дрона: 
+Drone {0} {1} Modifications	Дрон {0} {1} — модификации
+Drone {0} Modifications	Дрон {0} — модификации
+Ship Upgrade: {0}	Улучшение корабля: {0}
+Drone Upgrade: {0}	Улучшение дрона: {0}
+Assemble: Gather	Собрать: Gather
+Assemble: Generator	Собрать: Generator
+Assemble: Tow	Собрать: Tow
+trade propulsion fuel for scrap	обмен топлива двигателя на металлолом
+trade jump fuel for scrap	обмен топлива прыжка на металлолом
+create jump fuel	создать топливо прыжка
+trade for scrap	обмен на металлолом
+Unknown Category	Неизвестная категория
+The net total of scrap that will be generated ({0}) exceeds the ship's capacity by {1}.\r\n\r\nThat excess scrap will be discarded.  Are you sure you want to continue?	Итоговый металлолом ({0}) превышает вместимость корабля на {1}.\r\n\r\nЛишний металлолом будет отброшен. Продолжить точно?
+Modify element of ship	Изменить элемент корабля
+Switch to [W]eekly Leaderboard	Переключить на [W] таблицу недели
+Switch to [D]aily Leaderboard	Переключить на [D] таблицу дня
+Daily Leaderboard - 	Таблица дня - 
+Weekly Leaderboard - Week #	Таблица недели - Неделя #
+Jump to [C]urrent	Прыгнуть к [C] текущему
+Friends Leaderboard	Таблица друзей
+[G]lobal Leaderboard	[G]лобальная таблица
+Global Leaderboard	Глобальная таблица
+[F]riends Leaderboard	[F] таблица друзей
+prev page, 	пред. страница, 
+next page, 	след. страница, 
+Waiting for Data...	Ожидание данных...
+No Data Available for this Period	Нет данных за период
+Total Entries: {0}	Всего записей: {0}
+Next Challenge: {0:00}:{1:00}:{2:00}:{3:00}	Следующее испытание через: {0:00}:{1:00}:{2:00}:{3:00}
+[ENTER] = SELL FOR SCRAP	[ENTER] = ПРОДАТЬ НА МЕТАЛЛОЛОМ
+[ENTER] = BUY WITH SCRAP	[ENTER] = КУПИТЬ НА МЕТАЛЛОЛОМ
+Repair ship upgrade slot	Ремонт слота улучшения корабля
+Repair ship schematic view	Ремонт схемы корабля
+Unsaved Changes	Несохранённые изменения
+Do you want to save changed before closing the note?	Сохранить изменения перед закрытием заметки?
+Trading Post	Торговый пост
+Transferring Data...	Передача данных...
+Mapping Star System...	Картографирование звёздной системы...
+Bringing Systems online...	Вывод систем в сеть...
+Evaluating Data Integrity...	Проверка целостности данных...
+Re-registering Anomaly...	Повторная регистрация аномалии...
+Connecting navigation module...	Подключение навигационного модуля...
+Projecting stellar orientation...	Проекция звёздной ориентации...
+Plotting navigational matrix...	Построение навигационной матрицы...
+Capacitor warm-up sequence initiated...	Запуск прогрева конденсаторов...
+Banking processed data...	Сохранение обработанных данных...
+Calculating local acceleration...	Расчёт локального ускорения...
+Correcting current trajectory...	Коррекция текущей траектории...
+Beginning dronebay startup diagnostics	Запуск диагностики дронов
+Switch-gates 1-3 active...	Шлюзы-переключатели 1-3 активны...
+Detecting local objects...	Обнаружение локальных объектов...
+Loading banked coordinates...	Загрузка сохранённых координат...
+Running local diagnostics...	Локальная диагностика...
+Assessing LN2 storage levels...	Оценка уровней LN2...
+Repressurizing pod...	Повторная герметизация капсулы...

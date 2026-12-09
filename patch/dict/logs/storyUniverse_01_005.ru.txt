@@ -1,0 +1,15 @@
+[header.dungeon]
+[header.access:intact]
+
+
+********************************
+*********** ********************************
+***********
+******гистрированные торговые посты:
+[Trading_1:this.any], [System_1:Trading_1] System, [Galaxy_1:Trading_1] Galaxy
+[Trading_2:any], [System_2:Trading_2] System, [Galaxy_2:Trading_2] Galaxy
+[Trading_3:any], [System_3:Trading_3] System, [Galaxy_3:Trading_3] Galaxy
+[Trading_4:any], [System_4:Trading_4] System, [Galaxy_4:Trading_4] G*****
+*************************
+******************
+***************************************

@@ -1,0 +1,11 @@
+Ubuntu Mono font — © Dalton Maag Ltd.
+Licensed under the Ubuntu Font Licence, Version 1.0.
+
+The Ubuntu Font Licence 1.0 permits use, study, copy, merge, embed,
+modify, redistribute and sell modified and unmodified copies of the
+font software, subject to the conditions of that licence (in
+particular: the font may be redistributed with its licence, and
+modified versions must not be sold on their own).
+
+Full licence text: https://ubuntu.com/legal/fonts/license
+Font design: Dalton Maag (Ubuntu typeface family).

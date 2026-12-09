@@ -1,0 +1,26 @@
+[
+  {
+    "type": "HullIntegrity",
+    "fields": {
+      "Good": "Хорошо",
+      "Medium": "Средне",
+      "Poor": "Плохо",
+      "None": "Нет"
+    }
+  },
+  {
+    "type": "SlimeDifficulty",
+    "fields": {
+      "Disabled": "Выключено",
+      "Easy": "Легко",
+      "Normal": "Нормально"
+    }
+  },
+  {
+    "type": "SkinEnum",
+    "fields": {
+      "Default": "Обычный",
+      "Halloween": "Хэллоуин"
+    }
+  }
+]

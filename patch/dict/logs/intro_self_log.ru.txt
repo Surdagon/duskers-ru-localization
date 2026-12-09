@@ -1,0 +1,3 @@
+
+Обнаружена внешняя правка лога
+Прочитать? [Y/N] [YN#Y=intro_self_y_log:N=intro_self_n_log]

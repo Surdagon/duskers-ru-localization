@@ -1,0 +1,254 @@
+opens the salvage operations manual, or gives help for specific commands	открывает руководство по спасательным операциям или справку по командам
+\t\tIf just 'help' or 'help all' is entered, opens the salvage operations manual.	\t\tЕсли введён просто 'help' или 'help all', открывается руководство по спасательным операциям.
+\t\tIf help is entered with a specific command name, detailed help for that command will be displayed. Example: help generator.	\t\tЕсли после help указано имя команды, будет подробная справка по ней. Пример: help generator.
+clears console window	очищает окно консоли
+opens/closes all powered doors	открывает/закрывает все двери под питанием
+opens/closes all powered doors connected to the specified room(s)	открывает/закрывает все двери под питанием, связанные с указанными комнатами
+edit alias commands	редактировать команды-алиасы
+\t\tEdits alias file.	\t\tРедактирует файл алиасов.
+See provided aliases 'begin' and 'end' for help with basic formatting.	Справка по оформлению — готовые алиасы 'begin' и 'end'.
+ARGUMENTS	АРГУМЕНТЫ
+\t$d = door number (interchangable with $a)	\t$d = номер двери (можно вместо $a)
+\t$a = airlock number (interchangable with $d)	\t$a = номер шлюза (можно вместо $d)
+\t$r = room number	\t$r = номер комнаты
+\t$x = drone number	\t$x = номер дрона
+They can also be made optional by surrounding with parens: ($d)	Их можно сделать необязательными в скобках: ($d)
+Append a unique identifier for multiple, same-type arguments: $r1 $r2 $rA, etc	Несколько аргументов одного типа: $r1 $r2 $rA и т.д.
+EXAMPLES	ПРИМЕРЫ
+go=navigate $x $r	go=navigate $x $r
+\tusage: go 2 r5	\tиспользование: go 2 r5
+rescue=navigate $x1 $x2; tow $x1;	rescue=navigate $x1 $x2; tow $x1;
+\tusage: rescue 3 1 (same as 'navigate 3 1; tow 3')	\tиспользование: rescue 3 1 (то же, что 'navigate 3 1; tow 3')
+rescue=navigate $x1 ($x2) ($r); tow $x1;	rescue=navigate $x1 ($x2) ($r); tow $x1;
+\tsame as the previous BUT accepts EITHER a drone OR a room number	\tто же, но вместо номера — дрон ИЛИ комната
+toggles specified airlock(s)	открывает/закрывает указанные шлюзы
+\t\tOpens or closes one or more specified airlocks, so long as they are powered.	\t\tОткрывает или закрывает указанные шлюзы, если они под питанием.
+opens specified door(s)	открывает указанные двери
+\t\t'open all'      Open all powered doors	\t\t'open all'      Открыть все двери под питанием
+\t\t'open r12 r13'  Open all of a room's doors	\t\t'open r12 r13'  Открыть все двери комнаты
+\t\t'd1 d2'   'open' not required for door	\t\t'd1 d2'   'open' для двери не обязателен
+closes specified door(s)	закрывает указанные двери
+\t\t'close all'     Close all powered doors	\t\t'close all'     Закрыть все двери под питанием
+\t\t'close r12 r13' Close all of a room's doors	\t\t'close r12 r13' Закрыть все двери комнаты
+\t\t'd1 d2'   'close' not required for door	\t\t'd1 d2'   'close' для двери не обязателен
+list information about items in a drone's current room	список предметов в комнате дрона
+\t\t'info' list items in the specified drone's room	\t\t'info' — предметы в комнате указанного дрона
+retrieve status of the current derelict ship	статус текущего заброшенного корабля
+\t\tDisplays ship information determined from ship log.	\t\tПоказывает данные корабля из его бортовой записи.
+add/remove flag on room	поставить/снять метку с комнаты
+\t\t'flag r2 r3' toggles flags on room 2 and 3	\t\t'flag r2 r3' — переключить метки комнат 2 и 3
+\t\t'flag clear' clears all room flags	\t\t'flag clear' — снять все метки комнат
+display time in mission	время текущей миссии
+\t\treports time since first boarded derelict	\t\tвремя с первой высадки на заброшенный корабль
+degausses the current Drone's video feed	устранение помех видеопотока дрона
+\t\tFixes visual corruption of the drone view	\t\tИсправляет сбои изображения с дрона
+toggles specified door(s)	открывает/закрывает указанные двери
+\t\tOpen or close one or more specified doors, so long as they are powered and not destroyed.	\t\tОткрывает или закрывает указанные двери, если они под питанием и не разрушены.
+turns on area sensors in every room	включает датчики движения во всех комнатах
+opens all doors, regardless of power	открывает все двери, независимо от питания
+closes all doors, regardless of power	закрывает все двери, независимо от питания
+powers entire dungeon	подаёт питание на весь корабль
+scans entire dungeon	сканирует весь корабль целиком
+refreshed the navigation points	обновляет навигационные точки
+write command tree to console	выводит дерево команд в консоль
+reload alias file	перезагружает файл алиасов
+powers entire dungeon and turns on cheat mode	подаёт питание на весь корабль и включает чит-режим
+break everything. in every rooms.	ломает всё. Во всех комнатах.
+lists all drone upgrades, regardless if drone is.	список улучшений дронов (всех, независимо от оснащения)
+radiate the specified room	подвергает указанную комнату радиации
+kill a door with damager (like being chewed)	повредить дверь уроном (как будто погрызли)
+Ends mission, returns all drones in docking bay to home ship	Заканчивает миссию, возвращает дронов в стыковочный отсек
+\t\tWarning: Any drones outside of docking bay will be left behind.	\t\tВнимание: дроны вне стыковочного отсека будут оставлены.
+restarts the game with the same upgrades	перезапускает игру с теми же улучшениями
+spawns in random room, unless room specified	появляется в случайной комнате, если не указана
+deguasses	устранение помех
+\t\tbuzz buzz	\t\tжжж жжж
+commandeer the current derelict ship	захватить текущий заброшенный корабль
+\t\tOpens dialog to confirm personnel/equipment	\t\tОткрывает диалог подтверждения экипажа/оборудования
+\t\t transfer to currently docked derelict	\t\t перенос на пристыкованный заброшенный корабль
+\t\tRequirements: 	\t\tТребования:
+\t\t - All rooms must be verified	\t\t - Все комнаты должны быть проверены
+\t\t - Vessel must be free of infestations	\t\t - На корабле не должно быть заражений
+\t\t - Any radiation must be contained	\t\t - Вся радиация должна быть локализована
+\t\t - No airlocks exposed to space	\t\t - Нет шлюзов, открытых в космос
+\t\t - Not a Space Station, Fuel Depot, or Outpost	\t\t - Не космическая станция, не топливный склад и не аванпост
+scans specified room for items of interest, default: scans all powered rooms	сканирует указанную комнату; по умолчанию — все комнаты под питанием
+\t\tScans the specified room for items such as scrap and room items (terminals, etc.)	\t\tСканирует комнату: металлолом, терминалы и прочее
+\t\tIf no parameters specified, all powered rooms will be scanned.	\t\tБез параметров сканируются все комнаты под питанием.
+activates all ships defenses	активирует всю защиту корабля
+\t\tActivates defenses for all powered rooms that have defenses in them.	\t\tВключает защиту во всех запитанных комнатах с защитой.
+\t\tRooms with defenses have a turret placed in them.	\t\tВ таких комнатах стоит турель.
+\t\tActivating this will kill all enemies and drones in the room with the defenses.	\t\tАктивация убьёт всех врагов и дронов в комнате с защитой.
+surveys the ship	обследует корабль
+\t\tSurveys the ship	\t\tОбследует корабль
+shows <i>things</i>	показывает <i>предметы</i>
+hides <i>things</i>	скрывает <i>предметы</i>
+auto-navigates drone(s) to a room	автоматически ведёт дронов в комнату
+\t\t'navigate 1 2 r14' Navigate drones 1 and 2 to r14	\t\t'navigate 1 2 r14' Направляет дроны 1 и 2 в r14
+\t\t'navigate 1 d8'    Navigates drone 1 through d8	\t\t'navigate 1 d8'    Ведёт дрона 1 через d8
+\t\t'navigate 1 3'     Navigates drone 1 to drone 3	\t\t'navigate 1 3'     Ведёт дрона 1 к дрону 3
+\t\t'navigate 3'       (from drone view) Navigates drone 3 to current drone	\t\t'navigate 3'       (вид дрона) Ведёт дрона 3 к текущему дрону
+\t\tOpens or closes one or more specified doors, so long as they are powered.	\t\tОткрывает или закрывает указанные двери, если они под питанием.
+self destructs the drone with an optional delay	самоуничтожение дрона с необязательной задержкой
+\t\tWill damage everything in the current room.	\t\tПовредит всё в текущей комнате.
+\t\tThis command requires confirmation before executing	\t\tКоманда требует подтверждения перед выполнением
+\t\tTo cancel: type 'destruct' (quickly!) again	\t\tОтмена: быстро набрать 'destruct' ещё раз
+\t\t'destruct t10' issues destruct after 10 seconds	\t\t'destruct t10' — самоуничтожение через 10 секунд
+\t\t'destruct' (w/o time) is equal to 'destruct t3'	\t\t'destruct' без времени равно 'destruct t3'
+loot or swap upgrade with dead drone	взять или поменять улучшение у мёртвого дрона
+\t\tLOOT examples (requires empty slot):	\t\tПримеры LOOT (нужен пустой слот):
+\t\t\tloot [target item] ([target drone]).	\t\t\tloot [предмет] ([дрон]).
+\t\t\tloot generator	\t\t\tloot generator
+\t\t\tloot scan 1	\t\t\tloot scan 1
+\t\tSWAP exmaples:	\t\tПримеры SWAP (обмен):
+\t\t\tloot [target item] [source item] ([target drone])	\t\t\tloot [предмет] [исходный предмет] ([дрон])
+\t\t\tloot generator scan	\t\t\tloot generator scan
+\t\t\tloot sensor repair 3	\t\t\tloot sensor repair 3
+swap upgrades with another drone	обмен улучшениями с другим дроном
+\t\tType just 'swap' to show the swap interface	\t\tПросто 'swap' — показать интерфейс обмена
+\t\tUse arrow keys and ENTER to swap upgrades	\t\tСтрелки и ENTER меняют улучшения
+\t\tPress ESC to close the swap interface	\t\tESC закрывает интерфейс обмена
+\t\tNon GUI: 'swap [source item] [target item] ([target drone])'	\t\tБез GUI: 'swap [исходное] [цель] ([дрон])'
+list installed upgrades of other drones	список установленных улучшений чужих дронов
+\t\tCommon examples:	\t\tОбычные примеры:
+\t\t\tlist\t\t(lists all)	\t\t\tlist\t\t(список всех)
+\t\t\tlist 2\t\t(lists 2's upgrades)	\t\t\tlist 2\t\t(улучшения дрона 2)
+\t\t\tlist 2 4\t\t(lists 2 and 4's upgrades)	\t\t\tlist 2 4\t\t(улучшения дронов 2 и 4)
+\t\tAdditional drone-view examples:	\t\tЕщё примеры (вид дрона):
+\t\t\tlist me\t\t(lists active drone's upgrades)	\t\t\tlist me\t\t(улучшения активного дрона)
+\t\t\tlist me ([other drone(s)])\t\t(lists active drone's	\t\t\tlist me ([другие дроны])\t\t(улучшения активного дрона
+\t\t\t\t\t\tupgrades AS WELL AS other drone(s))	\t\t\t\t\t\tИ других дронов)
+discard upgrade item	выбросить улучшение
+\t\tDiscards the upgrade at the specified slot, leaving it on the ground.	\t\tВыбрасывает улучшение из указанного слота на пол.
+drop item	уронить предмет
+pickup previously dropped item	подобрать ранее уроненный предмет
+\t\tPicks up any dropped items within range.	\t\tПодбирает уроненные предметы в радиусе.
+drone dies	смерть дрона
+breaks all upgrades on the drone	ломает все улучшения на дроне
+does 50 damage to the drone	наносит дрону 50 урона
+increases speed of drone	увеличивает скорость дрона
+\t\tNo command to execute - applies automatically when installed on a drone	\t\tКоманды нет — действует автоматически после установки
+re-docks boarding vessel at specificed airlock	перешвартовать корабль к указанному шлюзу
+\t\tAirlock doors appear yellow on schematic.	\t\tДвери шлюзов на схеме жёлтые.
+detects movement in adjacent rooms (drone must be stationary)	замечает движение в соседних комнатах (дрон должен стоять)
+\t\tWhile active will show indicators in adjacent rooms,	\t\tПока активен, показывает индикаторы в соседних комнатах,
+\t\tRed indicates movement detected.	\t\tКрасный — движение обнаружено.
+\t\tYellow indicates results inconclusive.	\t\tЖёлтый — результат неясен.
+\t\tMoving parent drone deactivates motion sensor.	\t\tДвижение дрона отключает датчик движения.
+arms or disarms drone turret.	взводит/снимает турель дрона.
+\t\tWhen armed, will target threats in frontal cone.	\t\tС турелью целится в угрозы спереди.
+\t\tMoving will disarm the weapon.	\t\tДвижение снимает оружие с боевого взвода.
+\t\t'turret [on, off]' alternative syntax	\t\tСинтаксис: 'turret [on, off]'
+toggles stealth field	включает/выключает поле невидимости
+\t\tPrevents threats from detecting drone	\t\tМешает угрозам замечать дрона
+\t\tWhile active the drone can move.	\t\tДрон может двигаться при активном поле.
+\t\tWarning: taking damage may deactivate stealth field.	\t\tВнимание: урон может отключить поле невидимости.
+\t\tWarning: activating upgrades may deactivate stealth field	\t\tВнимание: активация улучшений может отключить поле.
+\t\tWarning: activating stealth field may deactivate other upgrades	\t\tВнимание: поле может отключить другие улучшения
+flash-charge mod to the stealth upgrade at the expense of a lower stealth time	mod вспышки для невидимости ценой меньшего времени маскировки
+gathers scrap, also lists current cargo	собирает металлолом, также показывает текущий груз
+\t\t'gather'      gather nearby scrap.	\t\t'gather'      собрать ближайший металлолом.
+\t\t'gather list' Lists how much scrap this drone has gathered.	\t\t'gather list' Сколько металлолома у дрона.
+\t\t'gather all' gathers all scrap in the room.	\t\t'gather all' собрать весь металлолом комнаты.
+picks up scrap	подбирает металлолом с земли
+\t\t'pickup'      pickup nearby scrap.	\t\t'pickup'      подобрать ближайший металлолом.
+\t\t'pickup all' pickup all scrap in the room.	\t\t'pickup all' подобрать весь металлолом комнаты.
+powers any nearby power inlet	питает ближайший вход питания
+\t\tAlso: generator [on, off]	\t\tТакже: generator [on, off]
+\t\tWarning: Moving from power inlet will disconnect generator.	\t\tВнимание: уход от входа отключит генератор.
+\t\tSchematic view [space] recommended after connecting	\t\tПосле подключения удобна схема [space]
+interface with nearby powered terminal	подключается к ближайшему терминалу под питанием
+\t\t'interface'      connect to terminal and list terminal commands	\t\t'interface'      подключение и список команд терминала
+\t\t'interface list' list terminal commands again	\t\t'interface list' снова список команд терминала
+\t\tType listed terminal commands to execute.	\t\tВведите команды терминала для выполнения.
+\t\tWarning: Moving from terminal will disconnect interface.	\t\tВнимание: уход от терминала отключит интерфейс.
+\t\tWarning: Use caution when activating terminal commands	\t\tВнимание: осторожно с командами терминала
+drops a lure which attracts nearby organic threats	сбрасывает приманку для органических угроз рядом
+\t\t'pickup' picks up unused lures	\t\t'pickup' подбирает неиспользованные приманки
+\t\t'lure [drop, pickup]' alternative syntax	\t\t'lure [drop, pickup]' другой синтаксис
+magnetically clamps item in room to prevent being pulled outside of ship	магнитно фиксирует предмет в комнате, чтобы не унесло наружу
+drops a probe which will explore rooms	сбрасывает зонд для разведки комнат
+\t\t'probe'  drops a probe which scans accessible rooms	\t\t'probe'  зонд сканирует доступные комнаты
+\t\t'pickup' picks up nearby active probe	\t\t'pickup' подобрать активный зонд поблизости
+\t\t'probe [drop, pickup]' alternative syntax	\t\t'probe [drop, pickup]' другой синтаксис
+\t\tProbes will attempt to navigate through any open doors.	\t\tЗонды попытаются пройти через открытые двери.
+greatly increase probe HP	сильно увеличивает HP зонда
+adds a stealth modification to the probe	добавляет зонду модификацию невидимости
+drops proximity mine	сбрасывает мину близкого действия
+\t\t'mine' drops a proximity mine: detonates when nearby threat detected	\t\t'mine' мина: взрывается при угрозе рядом
+\t\t'pickup' picks up nearby active mine	\t\t'pickup' подобрать активную мину рядом
+\t\t'mine [drop, pickup]' alternative syntax	\t\t'mine [drop, pickup]' другой синтаксис
+repair nearby broken items	чинит ближайшие сломанные предметы
+\t\tRepairs upgrades on drones that have errors, as well as broken items within a room.	\t\tЧинит улучшения дронов с ошибками и сломанное в комнате.
+\t\tYou must be near the item to repair it.	\t\tНужно быть рядом с предметом для ремонта.
+\t\tIf there is only one thing to repair, no parameters need to be specified	\t\tЕсли чинить нечего, кроме одного, параметры не нужны
+\t\tIf more than one items need repairing, entering the command with no paramters will list the items	\t\tКоманда без параметров покажет список предметов к ремонту
+\t\tIf you have enough repair resources to repair all items, enter repair all	\t\tЕсли ресурсов хватает на всё, введите repair all
+\t\tYou can also fix specific items by specifying their name	\t\tКонкретные предметы — по имени
+\t\tWoe is you if your repair upgrade breaks...	\t\tБеда, если сломается сам ремонтный апгрейд...
+scans the current room for undetected items	сканирует текущую комнату на скрытые предметы
+\t\tScans the drone's room for items of interest.	\t\tСканирует комнату дрона на интересные предметы.
+\t\tScans may reveal items undetected by first-pass inspection	\t\tСканирование находит то, что пропустил первый осмотр
+drops a sensor which continually scans a room for threats	сбрасывает датчик, непрерывно сканирующий комнату на угрозы
+\t\tA sensor cannot be retrieved once dropped	\t\tСброшенный датчик нельзя забрать обратно
+activates/deactivates shield	включает/выключает щит
+\t\tForcefield that protects the drone from damage.	\t\tСиловое поле защищает дрона от урона.
+shield recharges but has lower health	щит перезаряжается, но слабее
+radiation-proof shield	щит, устойчивый к радиации
+Acts as if shield broken by attack	ведёт себя так, будто щит разбит атакой
+drops proximity stun mine	сбрасывает оглушающую мину близкого действия
+\t\t'stun' drops a proximity stun: detonates when nearby threat detected	\t\t'stun' оглушение: взрывается при угрозе рядом
+\t\t'stun [drop, pickup]' alternative syntax	\t\t'stun [drop, pickup]' другой синтаксис
+arms/disarms turret	взводит/снимает турель
+\t\tWhen armed this weapon will fire in a full 360 degree radius at enemies.	\t\tВзведённое оружие стреляет по врагам во все стороны (360°).
+\t\tIf another live drone is close while armed, the weapon will be put in safety mode and will not fire.	\t\tЖивой дрон рядом включит предохранитель: огня не будет.
+teleports drone to specified room	телепортирует дрона в указанную комнату
+teleports sensors and traps placed in current room to the destination room	телепортирует датчики и ловушки из комнаты в целевую
+drops a remotely detonated explosive trap	сбрасывает дистанционно подрываемую взрывную ловушку
+\t\t'trap' drops a trap	\t\t'trap' сбросить ловушку
+\t\t'trap boom' detonates all dropped traps: damaging anything within room	\t\t'trap boom' взорвёт все ловушки в комнате
+\t\t'trap boom' entered in schematic view detonates all drone's traps	\t\t'trap boom' на схеме взрывает все ловушки дрона
+\t\t'pickup' picks up nearby active traps	\t\t'pickup' подобрать активные ловушки поблизости
+\t\t'trap [drop, pickup, boom]' alternative syntax	\t\t'trap [drop, pickup, boom]' другой синтаксис
+activate a sonic pulse that repels organic threats	активирует звуковой импульс против органических угроз
+\t\tDrives organic threats from room.	\t\tОтпугивает органические угрозы из комнаты.
+\t\tRequires drone to be stationary	\t\tДрон должен стоять неподвижно
+\t\t'sonic [on, off]' alternative syntax	\t\t'sonic [on, off]' другой синтаксис
+attach object for towing by this drone	прикрепить объект для буксировки этим дроном
+\t\tAttach/detach nearest movable object for towing.	\t\tПрикрепить/открепить ближайший подвижный объект.
+\t\tLikely objects: drone, ship upgrade	\t\tОбычно: дрон, улучшение корабля
+\t\tWhen more than one item is in range:	\t\tЕсли в радиусе несколько предметов:
+\t\t\tthe possible tow-able items will be listed.	\t\t\tвозможные объекты будут перечислены.
+\t\t\tthe object name will need to be specified.	\t\t\tпотребуется указать имя объекта.
+\t\t'tow [item_name]' alternative syntax	\t\t'tow [item_name]' другой синтаксис
+pry open unpowered doors	вскрывает двери без питания
+\t\tForces a door open, even when not powered	\t\tФорсирует дверь, даже без питания
+transports drone(s) to and from Outposts/Derelicts	перевозит дронов между аванпостами и заброшенными кораблями
+\t\tDestination room must have an active signal (indicated on schematic view)	\t\tУ целевой комнаты должен быть активный сигнал (на схеме)
+\t\tRoom to room transport will occur through docking bay	\t\tПеревозка между комнатами идёт через стыковочный отсек
+\t\t'transport 1 r2' Transport Drone 1 to Room r2	\t\t'transport 1 r2' Перевезти дрона 1 в r2
+\t\t'transport all r2' Transport all drones to Room r2	\t\t'transport all r2' Перевезти всех дронов в r2
+\t\t'transport 2 1'  Transport Drone 1 to Drone 2's room (must have transport receiver)	\t\t'transport 2 1'  Дрона 1 к комнате дрона 2 (нужен приёмник)
+\t\t'transport'   Lists Rooms with signals and number of remaining signals	\t\t'transport'   Список комнат с сигналом и остаток сигналов
+re-routes which rooms get powered by a power inlet	перенаправляет питание от входа по комнатам
+\t\tfirst room in command (e.g. r2) must have a power inlet	\t\tПервая комната (r2) должна иметь вход питания
+\t\tsubsequent rooms must be adjacent to the first room or each other	\t\tСледующие — смежные с первой или между собой
+\t\teach power inlet has a max number of rooms it can power	\t\tУ каждого входа питания свой лимит комнат
+\t\tother uses:	\t\tпрочее:
+\t\t\t'reroute r2 r4 r6 r7' - r2 inlet will now power r2 r4 r6 r7 and no others	\t\t\t'reroute r2 r4 r6 r7' — вход r2 питает только эти
+\t\t\t'reroute r2 status' - # of rooms 'r2' can power	\t\t\t'reroute r2 status' — сколько комнат может питать r2
+\t\t\t'reroute r2 -r6' - powers down 'r6'	\t\t\t'reroute r2 -r6' — отключить питание r6
+\t\t\t'reroute r2 +r6' - powers up 'r6' (if connected)	\t\t\t'reroute r2 +r6' — подать питание r6 (если рядом)
+remotely powers a power inlet	дистанционно запитывает вход питания
+\t\tpowers a known power inlet remotely (w/o a drone)	\t\tПитает известный вход питания без дрона
+\t\tto disconnect, re-issue command to powered inlet	\t\tДля отключения — повторить команду на вход под питанием
+Ship Cannon which can target a room	корабельная пушка по комнате
+\t\tfires the mothship's cannon at the targeted room	\t\tстреляет из пушки материнского корабля по комнате
+decontaminates radiation from a room	очищает радиацию в комнате
+\t\tclears radiation from a room	\t\tубирает радиацию из комнаты
+overloads electronic equipment	перегружает электронику
+\t\taffects found electronics in room	\t\tдействует на найденную электронику в комнате
+\t\tdamages surroundings	\t\tповреждает окружение
+\t\thigh chance of equipment failure	\t\tвысокий шанс отказа оборудования
+solders door shut	припаивает дверь наглухо
+\t\tsolders door shut	\t\tприпаивает дверь наглухо

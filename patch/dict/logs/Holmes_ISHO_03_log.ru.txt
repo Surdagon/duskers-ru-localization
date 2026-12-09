@@ -1,0 +1,8 @@
+[R]
+[Отрывок...]
+1182	[Derelict_1:any.any#DEFNAME=Private]	[System_1:Derelict_1] System	[Galaxy_1:Derelict_1] Galaxy
+1185	[Derelict_2:any.any#DEFNAME=Private:Visited=False^PD1=1]	************	[Galaxy_2:Derelict_2] Galaxy
+1188	[Derelict_3:any.any#DEFNAME=Private]	[System_3:Derelict_3] System	***************
+[...Отрывок]
+{/Относится из-за CIC док ID '1185' 
+Рекомендуемое действие: найти и получить доступ к судну "[Derelict_2]", чтобы получить финальный алгоритм от д-ра Дж. Холмса}

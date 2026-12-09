@@ -1,0 +1,3 @@
+
+Обнаружена внешняя правка лога
+Прочитать? [Y/N] [YN#Y=example_conditional_y:N=example_conditional_n]

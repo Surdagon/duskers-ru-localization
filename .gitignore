@@ -1,0 +1,8 @@
+# Lab workspace: game copy, decompiled sources, downloaded tools — never shipped
+lab/
+*.log
+__pycache__/
+*.pyc
+duskers-ru-backup/
+*.pdb
+release/

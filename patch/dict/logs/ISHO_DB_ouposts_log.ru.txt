@@ -1,0 +1,8 @@
+[R]
+[Отрывок...]
+1313	ISHO Medical Outpost	[Outpost_1:any.any#DEFNAME=Medical Outpost]	[System_1:Outpost_1] System	[Galaxy_1:Outpost_1] Galaxy
+1315	ISHO Medical Outpost	[Outpost_2:any.any#DEFNAME=Medical Outpost]	[System_2:Outpost_2] System	*************
+1316	ISHO Medical Outpost	[Outpost_3:any.any#DEFNAME=Medical Outpost]	***************	[Galaxy_3:Outpost_3] Galaxy
+[...Отрывок]
+{/Отрывок из базы данных судов CIC
+Относится из-за местоположений медицинских аванпостов ISHO}
